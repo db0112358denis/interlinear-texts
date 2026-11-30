@@ -117,6 +117,7 @@ const PAIR=false;const KEY='chalisa-';const T={
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let D=null,lang='en';
 try{const v=localStorage.getItem(KEY+'lang');if(v==='ru'||v==='en')lang=v}catch(e){}
+try{const q=new URLSearchParams(location.search).get('lang');if(q==='ru'||q==='en')lang=q}catch(e){}
 const wspan=(w,end,stop)=>{const r0=lang==='ru'?w[2]:w[0],r=r0+(stop&&!/[.!?]$/.test(r0)?'.':''),g=lang==='ru'?w[3]:w[1];return `<span class="w${end?' pe':''}"><span class="g">${esc(g)}</span><span class="r">${esc(r)}</span></span>`};
 const group=ls=>{const out=[];let run=[],np=0;const flush=()=>{if(run.length){out.push(`<div class="line">${run.join('')}</div>`);run=[]}};
   for(const l of ls){if(PAIR&&l.length<=4){l.forEach((w,i)=>run.push(wspan(w,i===l.length-1)));if(++np===2){flush();np=0}}else{flush();np=0;out.push(`<div class="line">${l.map((w,i)=>wspan(w,false,i===l.length-1)).join('')}</div>`)}}
