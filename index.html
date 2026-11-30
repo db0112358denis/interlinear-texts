@@ -50,13 +50,13 @@ footer{margin-top:36px;color:var(--gloss);font-size:13px;text-align:center}
     <h1 data-i="title"></h1>
     <p data-i="intro"></p>
   </header>
-  <a class="item" href="jaap-sahib/">
+  <a class="item" href="jaap-sahib/" data-base="jaap-sahib/">
     <h2 data-i="jaapT"></h2>
     <p class="meta" data-i="jaapM"></p>
     <div class="sample" id="sj"></div>
     <span class="go" data-i="open"></span>
   </a>
-  <a class="item" href="hanuman-chalisa/">
+  <a class="item" href="hanuman-chalisa/" data-base="hanuman-chalisa/">
     <h2 data-i="chT"></h2>
     <p class="meta" data-i="chM"></p>
     <div class="sample" id="sc"></div>
@@ -89,10 +89,13 @@ const S={
 };
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let lang=/^ru\b/i.test(navigator.language||'')?'ru':'en';try{const v=localStorage.getItem('home-lang');if(v==='ru'||v==='en')lang=v}catch(e){}
+try{const q=new URLSearchParams(location.search).get('lang');if(q==='ru'||q==='en')lang=q}catch(e){}
+const setUrl=()=>{try{const u=new URL(location.href);u.searchParams.set('lang',lang);history.replaceState(null,'',u)}catch(e){}};
 const render=()=>{const t=T[lang];document.documentElement.lang=lang;document.title=t.title;
   for(const el of document.querySelectorAll('[data-i]'))el.textContent=t[el.dataset.i];
   for(const id of ['sj','sc'])document.getElementById(id).innerHTML=S[lang][id].map(([g,r])=>`<span class="w"><span class="g">${esc(g)}</span><span class="r">${esc(r)}</span></span>`).join('');
-  for(const b of document.querySelectorAll('.lang button'))b.setAttribute('aria-pressed',b.dataset.l===lang)};
+  for(const b of document.querySelectorAll('.lang button'))b.setAttribute('aria-pressed',b.dataset.l===lang);
+  for(const a of document.querySelectorAll('a.item'))a.setAttribute('href',a.dataset.base+'?lang='+lang);setUrl()};
 for(const b of document.querySelectorAll('.lang button'))b.addEventListener('click',()=>{lang=b.dataset.l;
   try{localStorage.setItem('home-lang',lang);localStorage.setItem('jaap-lang',lang);localStorage.setItem('chalisa-lang',lang)}catch(e){}render()});
 render();

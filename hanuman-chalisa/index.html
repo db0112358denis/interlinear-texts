@@ -140,6 +140,7 @@ for(const b of document.querySelectorAll('.lang button'))b.addEventListener('cli
   // keep the reader at the same stanza
   const sts=[...document.querySelectorAll('.st')];const cur=sts.find(e=>e.getBoundingClientRect().bottom>70);
   lang=b.dataset.l;try{localStorage.setItem(KEY+'lang',lang)}catch(e){}
+  try{const u=new URL(location.href);u.searchParams.set('lang',lang);history.replaceState(null,'',u)}catch(e){}
   render();if(cur){const el=document.getElementById(cur.id);if(el)el.scrollIntoView({block:'start'})}
 });
 const root=document.getElementById('text');
