@@ -37,6 +37,7 @@ header p{color:var(--gloss);margin:0 auto;max-width:56ch}
 .r{font:19px/1.3 "Noto Serif",serif}
 .go{display:inline-block;margin-top:12px;color:var(--kesri);font-weight:600;font-size:15px}
 .pdf{margin:28px 0 0;padding:16px 18px;background:var(--soft);border-radius:10px;font-size:15px}
+.pl{margin:8px 0 0;padding-left:18px}.pl li{margin:4px 0}.hint{margin:8px 0 0;color:var(--gloss);font-size:13px}
 .pdf a,footer a{color:inherit;text-underline-offset:2px}
 footer{margin-top:36px;color:var(--gloss);font-size:13px;text-align:center}
 </style>
@@ -61,7 +62,13 @@ footer{margin-top:36px;color:var(--gloss);font-size:13px;text-align:center}
     <div class="sample" id="sc"></div>
     <span class="go" data-i="open"></span>
   </a>
-  <div class="pdf"><span data-i="pdfT"></span> <a href="pdf/jaap-sahib-ru-booklet-A4.pdf" data-i="pdfB"></a> · <a href="pdf/jaap-sahib-ru-A5.pdf" data-i="pdfA"></a></div>
+  <div class="pdf"><b data-i="pdfT"></b>
+  <ul class="pl">
+   <li><span data-i="pJR"></span> <a href="pdf/jaap-sahib-ru-booklet-A4.pdf" data-i="pdfB"></a> · <a href="pdf/jaap-sahib-ru-A5.pdf" data-i="pdfA"></a></li>
+   <li><span data-i="pJE"></span> <a href="pdf/jaap-sahib-en-booklet-A4.pdf" data-i="pdfB"></a> · <a href="pdf/jaap-sahib-en-A5.pdf" data-i="pdfA"></a></li>
+   <li><span data-i="pCR"></span> <a href="pdf/hanuman-chalisa-ru-booklet-A4.pdf" data-i="pdfB"></a> · <a href="pdf/hanuman-chalisa-ru-A5.pdf" data-i="pdfA"></a></li>
+   <li><span data-i="pCE"></span> <a href="pdf/hanuman-chalisa-en-booklet-A4.pdf" data-i="pdfB"></a> · <a href="pdf/hanuman-chalisa-en-A5.pdf" data-i="pdfA"></a></li>
+  </ul><p class="hint" data-i="hint"></p></div>
   <footer><span data-i="foot"></span> <a href="https://github.com/shabados/database">Shabad OS Database</a> (MIT License).</footer>
 </div>
 <script>
@@ -69,10 +76,10 @@ footer{margin-top:36px;color:var(--gloss);font-size:13px;text-align:center}
 const T={
  en:{title:'Interlinear Sacred Texts',intro:'Two prayers with a word-for-word gloss above every word and a plain translation after each verse. Switch between English and Russian on every page.',
   jaapT:'Jaap Sahib',jaapM:'Guru Gobind Singh · Braj Bhasha · 199 stanzas',chT:'Hanumān Chālīsā',chM:'Goswāmī Tulsīdās · Awadhi · 43 verses',open:'Open →',
-  pdfT:'Printable Russian edition of Jaap Sahib:',pdfB:'A4 booklet (PDF)',pdfA:'A5 pages (PDF)',foot:'Gurmukhi source text of Jaap Sahib:'},
+  pdfT:'Printable booklets',pdfB:'A4 booklet',pdfA:'A5 pages',pJR:'Jaap Sahib, Russian:',pJE:'Jaap Sahib, English:',pCR:'Hanumān Chālīsā, Russian:',pCE:'Hanumān Chālīsā, English:',hint:'Print the A4 booklet double-sided (flip on short edge), fold the stack in half and staple along the fold.',foot:'Gurmukhi source text of Jaap Sahib:'},
  ru:{title:'Священные тексты с подстрочником',intro:'Две молитвы с пословным переводом над каждым словом и связным переводом после каждого стиха. На каждой странице можно переключить английский и русский.',
   jaapT:'Джаап Сахиб',jaapM:'Гуру Гобинд Сингх · брадж-бхаша · 199 строф',chT:'Хануман Чалиса',chM:'Госвами Тулсидас · авадхи · 43 стиха',open:'Открыть →',
-  pdfT:'Русское издание Джаап Сахиба для печати:',pdfB:'буклет A4 (PDF)',pdfA:'страницы A5 (PDF)',foot:'Исходный текст Джаап Сахиба на гурмукхи:'}
+  pdfT:'Буклеты для печати',pdfB:'буклет A4',pdfA:'страницы A5',pJR:'Джаап Сахиб, русский:',pJE:'Джаап Сахиб, английский:',pCR:'Хануман Чалиса, русский:',pCE:'Хануман Чалиса, английский:',hint:'Буклет A4 печатайте с двух сторон (переворот по короткому краю), сложите стопку пополам и скрепите по сгибу.',foot:'Исходный текст Джаап Сахиба на гурмукхи:'}
 };
 const S={
  en:{sj:[['salutation to You','Namastvañ'],['O Timeless One','akāle.'],['salutation to You','Namastvañ'],['O Merciful One','kripāle.']],

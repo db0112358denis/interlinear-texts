@@ -4,7 +4,10 @@ Two prayers presented interlinearly: a word-for-word gloss above every word of t
 
 - **[Jaap Sahib](jaap-sahib/)** — Guru Gobind Singh, Sri Dasam Granth. Braj Bhasha with Sanskrit, Persian and Arabic vocabulary. 199 stanzas.
 - **[Hanuman Chalisa](hanuman-chalisa/)** — Goswami Tulsidas. Awadhi. 2 opening dohas, 40 chaupais, closing doha.
-- **Printable Russian edition of Jaap Sahib:** [A4 booklet](pdf/jaap-sahib-ru-booklet-A4.pdf) (print double-sided, flip on short edge, fold and staple) · [A5 pages](pdf/jaap-sahib-ru-A5.pdf)
+- **Printable booklets** (A4, print double-sided, flip on short edge, fold and staple; or A5 pages):
+  - Jaap Sahib — Russian: [A4 booklet](pdf/jaap-sahib-ru-booklet-A4.pdf) · [A5](pdf/jaap-sahib-ru-A5.pdf) · English: [A4 booklet](pdf/jaap-sahib-en-booklet-A4.pdf) · [A5](pdf/jaap-sahib-en-A5.pdf)
+  - Hanuman Chalisa — Russian: [A4 booklet](pdf/hanuman-chalisa-ru-booklet-A4.pdf) · [A5](pdf/hanuman-chalisa-ru-A5.pdf) · English: [A4 booklet](pdf/hanuman-chalisa-en-booklet-A4.pdf) · [A5](pdf/hanuman-chalisa-en-A5.pdf)
+- **Short links:** tinyurl.com/jaap-sahib-ru · tinyurl.com/jaap-sahib-en · tinyurl.com/hanuman-chalisa-ru · tinyurl.com/hanuman-chalisa-en
 
 ## Notes
 
