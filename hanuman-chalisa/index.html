@@ -152,6 +152,15 @@ render();
 fetch('data.json').then(r=>r.json()).then(d=>{D=d;render();if(location.hash){const el=document.getElementById(location.hash.slice(1));if(el)el.scrollIntoView()}})
  .catch(()=>{root.innerHTML='<p>Could not load the text. Please reload the page.</p>'});
 }
+
+/* keep the screen on while reading */
+{
+let lock=null;
+const keepAwake=async()=>{try{if(!('wakeLock' in navigator)||document.visibilityState!=='visible'||lock)return;lock=await navigator.wakeLock.request('screen');lock.addEventListener('release',()=>{lock=null})}catch(e){lock=null}};
+keepAwake();
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')keepAwake()});
+for(const ev of ['click','touchend','keydown'])document.addEventListener(ev,keepAwake,{passive:true});
+}
 </script>
 </body>
 </html>
