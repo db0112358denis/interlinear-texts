@@ -138,10 +138,10 @@ const render=()=>{
 for(const b of document.querySelectorAll('.lang button'))b.addEventListener('click',()=>{
   if(b.dataset.l===lang)return;
   // keep the reader at the same stanza
-  const sts=[...document.querySelectorAll('.st')];const cur=sts.find(e=>e.getBoundingClientRect().bottom>70);
+  const sts=[...document.querySelectorAll('.st')];const cur=sts.find(e=>e.getBoundingClientRect().top>=0)||sts.find(e=>e.getBoundingClientRect().bottom>0);const top0=cur?cur.getBoundingClientRect().top:0;const y0=window.scrollY;
   lang=b.dataset.l;try{localStorage.setItem(KEY+'lang',lang)}catch(e){}
   try{const u=new URL(location.href);u.searchParams.set('lang',lang);history.replaceState(null,'',u)}catch(e){}
-  render();if(cur){const el=document.getElementById(cur.id);if(el)el.scrollIntoView({block:'start'})}
+  render();const el=cur&&document.getElementById(cur.id);if(el&&y0>0){window.scrollBy({top:el.getBoundingClientRect().top-top0,behavior:'instant'})}else{window.scrollTo({top:y0,behavior:'instant'})}
 });
 const root=document.getElementById('text');
 const bind=(id,cls)=>{const el=document.getElementById(id);const set=()=>root.classList.toggle(cls,!el.checked);
