@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jaap Sahib Interlinear</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;1,400&family=Noto+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: reverent, quiet, scholarly; the text leads, nothing decorates it.
+   IDEA: a gutka page with a teacher's pencilled gloss over every word.
+   PICTURE: the interlinear verse itself, beginning at the top.
+   COLOUR and TYPE: white page, deep indigo ink, kesri accent for stanza numbers and chhand names; Noto Serif for the bani, Noto Sans for glosses.
+   LAYOUT: one centred reading column; word stacks wrap like prose. */
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#0f1324);--ink:light-dark(#141a3a,#e9ebf5);
+  --gloss:light-dark(#4d5685,#a9b1dc);--kesri:light-dark(#c25e00,#f0a24a);
+  --rule:light-dark(#e3e5ee,#262c47);--soft:light-dark(#f5f6fa,#161b31)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:920px;margin:0 auto;padding:clamp(24px,4vw,56px) max(5vw,16px) 80px}
+header h1{font:600 clamp(32px,5vw,44px)/1.05 "Noto Serif",Georgia,serif;margin:0 0 6px;text-wrap:balance}
+header p{margin:0;color:var(--gloss);max-width:62ch}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;flex-wrap:nowrap;gap:6px;align-items:center;margin:16px 0 6px;padding:6px 0;border-bottom:1px solid var(--rule)}
+.bar label{display:flex;gap:6px;align-items:center;height:36px;padding:0 10px;border:1px solid var(--rule);border-radius:999px;background:var(--soft);cursor:pointer;font-size:14px;white-space:nowrap}
+.bar input{width:16px;height:16px;margin:0;accent-color:var(--kesri)}
+.lang{margin-left:auto;display:flex;height:36px;border:1px solid var(--rule);border-radius:999px;overflow:hidden;background:var(--soft);flex:none}
+.lang button{border:0;background:none;color:var(--ink);font:600 13px/1 "Noto Sans",sans-serif;padding:0 12px;cursor:pointer;min-width:44px}
+.lang button[aria-pressed=true]{background:var(--kesri);color:#fff}
+.lang button:focus-visible{outline:2px solid var(--kesri);outline-offset:-2px}
+.bar .key{margin-left:auto;font-size:13px;color:var(--gloss);display:flex;gap:6px;align-items:flex-end}
+.key .u{display:inline-flex;flex-direction:column;align-items:center;line-height:1.2}
+.key .u b{font-weight:500;font-size:13px}.key .u i{font:15px "Noto Serif",serif;color:var(--ink);font-style:normal}
+.head{text-align:center;margin:34px 0 10px}
+.head .line{justify-content:center}.head .tr{border:0;padding:0}
+.chhand{margin:44px 0 6px;font:600 15px/1.3 "Noto Sans",sans-serif;color:var(--kesri);display:flex;align-items:center;gap:12px}
+.chhand::after{content:"";flex:1;height:1px;background:var(--rule)}
+.st{display:grid;grid-template-columns:44px minmax(0,1fr);gap:0 10px;padding:18px 0;border-bottom:1px solid var(--rule)}
+.num{font:600 15px/1 "Noto Serif",serif;color:var(--kesri);padding-top:30px;text-align:right}
+.line{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:flex-end;padding:6px 0}
+.w{display:inline-flex;flex-direction:column;align-items:center;text-align:center;flex:none}
+.g{max-width:150px;min-width:min-content;overflow-wrap:normal;hyphens:manual;font:500 12.5px/1.25 "Noto Sans",sans-serif;color:var(--gloss);min-height:1.25em;margin-bottom:3px;text-wrap:balance}
+.r{font:19px/1.3 "Noto Serif",Georgia,serif;white-space:nowrap}
+.dand{font:19px/1.3 "Noto Serif",serif;color:var(--gloss);align-self:flex-end}
+.w.pe{margin-right:14px}
+.tr{font:italic 15.5px/1.5 "Noto Serif",serif;color:var(--gloss);margin:2px 0 10px;padding-left:12px;border-left:2px solid var(--rule)}
+.hide-tr .tr{display:none}
+.hide-g .g{visibility:hidden}
+.notes{margin-top:48px;background:var(--soft);padding:20px 22px;border-radius:6px;font-size:15px}
+.notes h2{font:600 18px/1.3 "Noto Serif",serif;margin:0 0 8px}
+.notes a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.notes ul{margin:0;padding-left:20px}.notes li{margin:4px 0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.bar input:focus-visible{outline:2px solid var(--kesri);outline-offset:2px}
+@media(max-width:600px){
+  .wrap{padding:22px 16px 64px}
+  header h1{font-size:34px}
+  header p{font-size:15px;line-height:1.5}
+  .bar{margin:12px -16px 0;padding:6px 16px;gap:6px}
+  .bar label{padding:0 9px;font-size:13px}
+  .bar .key{display:none}
+  .head{margin:26px 0 4px}
+  .chhand{margin:34px 0 2px;font-size:14px}
+  .st{display:block;padding:16px 0 10px}
+  .num{text-align:left;padding:0 0 6px;font-size:14px}
+  .line{gap:10px 12px;padding:4px 0}
+  .g{max-width:108px}
+  .g{font-size:12px;line-height:1.2}
+  .r{font-size:18px}
+  .dand{font-size:17px}
+  .tr{font-size:15px;margin:4px 0 12px;padding-left:10px}
+  .notes{margin:40px -16px 0;border-radius:0;padding:18px 16px;font-size:14.5px}
+}
+@media(max-width:600px){.g{max-width:78px}.g{font-size:11px;line-height:1.15}.r{font-size:17px}.line{gap:8px 8px}.w.pe{margin-right:10px}}
+@media(max-width:360px){.g{max-width:72px}.r{font-size:16px}.line{gap:8px 6px}.w.pe{margin-right:8px}}
+@media print{.bar{display:none}.st{break-inside:avoid}}
+.nav{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px;margin:0 0 4px;scrollbar-width:thin}
+.nav a{flex:none;display:flex;flex-direction:column;justify-content:center;min-height:44px;padding:4px 12px;border:1px solid var(--rule);border-radius:8px;color:var(--ink);text-decoration:none;font-size:13px;line-height:1.25;background:var(--soft)}
+.nav a span{color:var(--gloss);font-size:12px}
+.nav a:focus-visible{outline:2px solid var(--kesri);outline-offset:2px}
+.chhand{flex-wrap:wrap}.chhand small{order:3;flex-basis:100%;font-weight:500;color:var(--gloss);font-size:13px;margin-top:2px}
+.st .tr{margin-top:8px}
+.top{display:inline-block;margin-top:28px;color:var(--kesri);font-size:14px}
+html{scroll-padding-top:70px}
+@media(max-width:600px){.nav{margin:0 -16px;padding:10px 16px}}
+@media(max-width:360px){.bar label{padding:0 7px;font-size:12.5px;gap:4px}.lang button{padding:0 9px;min-width:38px}}
+</style>
+</head>
+<body>
+<div class="wrap" id="top">
+<header>
+  <h1 data-i="title">Jaap Sahib</h1>
+  <p data-i="intro"></p>
+</header>
+<div class="bar">
+  <label><input type="checkbox" id="tg" checked> <span data-i="glosses"></span></label>
+  <label><input type="checkbox" id="tt" checked> <span data-i="trans"></span></label>
+  <div class="lang" role="group" aria-label="Language"><button type="button" data-l="en">EN</button><button type="button" data-l="ru">RU</button></div>
+</div>
+<nav class="nav" id="nav" aria-label="Sections"></nav>
+<main id="text"><p style="color:var(--gloss)">Loading…</p></main>
+<section class="notes">
+  <h2 data-i="aboutH"></h2>
+  <ul id="notes"></ul>
+  <a class="top" href="#top" data-i="back"></a>
+</section>
+</div>
+<script>
+{
+const T={
+ en:{title:'Jaap Sahib',intro:'The Jaap of Guru Gobind Singh, written in Braj Bhasha with Sanskrit, Persian and Arabic vocabulary, in romanized form: all 199 stanzas. A word-for-word English gloss sits above each word, with a plain English rendering after each stanza.',glosses:'Glosses',trans:'Translations',aboutH:'About this text',back:'Back to top',
+  notes:['The source text is the Gurmukhi of the Shabad OS Gurbani database (Sri Dasam Granth, Jaap Sahib), romanized with Shabad OS transliteration rules and adapted to mark long vowels (ā ī ū), retroflex consonants (ṭ ḍ ṇ ṛ) and nasalized vowels (ñ, as in <i>haiñ</i>, said like a soft nasal “n”).','Glosses follow word order exactly, so they read as a word-by-word key rather than English sentences. The rendering after each stanza gives the sense.','<b>Namastañ / Namastvañ / Namo</b> are glossed “salutation (to You)”. In the Chāchrī stanzas, <b>haiñ</b> is “(You) are”; in the Bhagvatī stanzas, <b>ki</b> is “that”.','Where commentators differ (for example <i>chakr</i> in stanza 1, or <i>pān</i> and <i>bād</i> in stanza 48), one common reading is used.','Gurmukhi source text: <a href="https://github.com/shabados/database">Shabad OS Database</a>, © Shabad OS Organization and Contributors, MIT License.','Russian edition as a printable booklet: <a href="../pdf/jaap-sahib-ru-booklet-A4.pdf">A4 booklet (PDF)</a> · <a href="../pdf/jaap-sahib-ru-A5.pdf">A5 pages (PDF)</a>. <a href="../">All texts</a>.']},
+ ru:{title:'Джаап Сахиб',intro:'Джаап Гуру Гобинд Сингха, написанный на брадж-бхаше с санскритской, персидской и арабской лексикой, в кириллической транслитерации: все 199 строф. Над каждым словом — пословный русский перевод, после каждой строфы — связный перевод.',glosses:'Пословно',trans:'Перевод',aboutH:'О тексте',back:'Наверх',
+  notes:['Исходный текст — гурмукхи из базы данных Shabad OS (Шри Дасам Грантх, Джаап Сахиб). Кириллица передаёт произношение упрощённо: долгота гласных и ретрофлексные согласные не обозначаются, носовой призвук передан буквой «н».','Пословный перевод точно следует порядку слов оригинала и служит ключом к тексту, а не связной фразой. Смысл строфы передан в переводе после неё.','<b>Намастан / Намастван / Намо</b> переводятся как «поклон (Тебе)». В строфах чачри <b>хэ</b> — «(Ты) есть»; в строфах бхагвати <b>ке</b> — «что».','Там, где толкователи расходятся (например, <i>чакр</i> в строфе 1 или <i>пан</i> и <i>бад</i> в строфе 48), выбрано одно распространённое толкование.','Исходный текст на гурмукхи: <a href="https://github.com/shabados/database">база данных Shabad OS</a>, © Shabad OS Organization and Contributors, лицензия MIT.','Русское издание для печати: <a href="../pdf/jaap-sahib-ru-booklet-A4.pdf">буклет A4 (PDF)</a> · <a href="../pdf/jaap-sahib-ru-A5.pdf">страницы A5 (PDF)</a>. <a href="../">Все тексты</a>.']}
+};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let D=null,lang='en';
+try{const v=localStorage.getItem('jaap-lang');if(v==='ru'||v==='en')lang=v}catch(e){}
+const wspan=(w,end,stop)=>{const r0=lang==='ru'?w[2]:w[0],r=r0+(stop&&!/[.!?]$/.test(r0)?'.':''),g=lang==='ru'?w[3]:w[1];return `<span class="w${end?' pe':''}"><span class="g">${esc(g)}</span><span class="r">${esc(r)}</span></span>`};
+const group=ls=>{const out=[];let run=[],np=0;const flush=()=>{if(run.length){out.push(`<div class="line">${run.join('')}</div>`);run=[]}};
+  for(const l of ls){if(ls.length>=4&&l.length<=4&&l.map(w=>w[0]).join(" ").length<=25){l.forEach((w,i)=>run.push(wspan(w,i===l.length-1,i===l.length-1)));if(++np===2){flush();np=0}}else{flush();np=0;out.push(`<div class="line">${l.map((w,i)=>wspan(w,false,i===l.length-1)).join('')}</div>`)}}
+  flush();return out.join('')};
+const render=()=>{
+  const t=T[lang];document.documentElement.lang=lang;document.title=t.title;
+  for(const el of document.querySelectorAll('[data-i]'))el.textContent=t[el.dataset.i];
+  document.getElementById('notes').innerHTML=t.notes.map(n=>`<li>${n}</li>`).join('');
+  for(const b of document.querySelectorAll('.lang button'))b.setAttribute('aria-pressed',b.dataset.l===lang);
+  if(!D)return;
+  const ru=lang==='ru';
+  const head=`<div class="head">${D.head.map(l=>`<div class="line">${l.map(w=>wspan(w)).join('')}</div>`).join('')}<p class="tr">${esc(D.headTr[lang])}</p></div>`;
+  document.getElementById('text').innerHTML=head+D.sections.map((s,i)=>{const ti=ru?s.titleRu:s.title,su=ru?s.subRu:s.sub;
+    return `<h2 class="chhand" id="sec${i}">${esc(ti)} <small>— ${esc(ru?s.glossRu:s.gloss)}${su?` · ${esc(su)}`:''}</small></h2>`+
+    s.stanzas.map(x=>`<div class="st" id="s${x.n}"><div class="num">${x.n}</div><div>${group(x.l)}<p class="tr">${esc(ru?x.tr:x.t)}</p></div></div>`).join('')}).join('');
+  document.getElementById('nav').innerHTML=D.sections.map((s,i)=>`<a href="#sec${i}">${esc((ru?s.titleRu:s.title).replace(/ (Chhand|Чханд)$/,''))}<span>${s.from===s.to?s.from:s.from+'–'+s.to}</span></a>`).join('');
+};
+for(const b of document.querySelectorAll('.lang button'))b.addEventListener('click',()=>{
+  if(b.dataset.l===lang)return;
+  // keep the reader at the same stanza
+  const sts=[...document.querySelectorAll('.st')];const cur=sts.find(e=>e.getBoundingClientRect().bottom>70);
+  lang=b.dataset.l;try{localStorage.setItem('jaap-lang',lang)}catch(e){}
+  render();if(cur){const el=document.getElementById(cur.id);if(el)el.scrollIntoView({block:'start'})}
+});
+const root=document.getElementById('text');
+const bind=(id,cls)=>{const el=document.getElementById(id);const set=()=>root.classList.toggle(cls,!el.checked);
+  try{const v=localStorage.getItem('jaap-'+id);if(v!==null)el.checked=v==='1'}catch(e){}
+  set();el.addEventListener('change',()=>{set();try{localStorage.setItem('jaap-'+id,el.checked?'1':'0')}catch(e){}})};
+bind('tg','hide-g');bind('tt','hide-tr');
+render();
+fetch('data.json').then(r=>r.json()).then(d=>{D=d;render();if(location.hash){const el=document.getElementById(location.hash.slice(1));if(el)el.scrollIntoView()}})
+ .catch(()=>{root.innerHTML='<p>Could not load the text. Please reload the page.</p>'});
+}
+</script>
+</body>
+</html>

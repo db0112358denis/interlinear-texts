@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interlinear Sacred Texts</title>
+<meta name="description" content="Jaap Sahib and Hanuman Chalisa with a word-for-word gloss above every word, in English and Russian.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;1,400&family=Noto+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: quiet, reverent library index.
+   IDEA: the title page of a small prayer book with two entries.
+   PICTURE: each text shown by a sample interlinear line.
+   COLOUR and TYPE: white / deep indigo / kesri accent, as on the text pages.
+   LAYOUT: one column, two entries, language switch at top. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1324);--ink:light-dark(#141a3a,#e9ebf5);--gloss:light-dark(#4d5685,#a9b1dc);--kesri:light-dark(#c25e00,#f0a24a);--rule:light-dark(#e3e5ee,#262c47);--soft:light-dark(#f5f6fa,#161b31)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans",system-ui,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:clamp(20px,4vw,48px) max(5vw,16px) 64px}
+.top{display:flex;justify-content:flex-end}
+.lang{display:flex;height:36px;border:1px solid var(--rule);border-radius:999px;overflow:hidden;background:var(--soft)}
+.lang button{border:0;background:none;color:var(--ink);font:600 13px "Noto Sans",sans-serif;padding:0 14px;cursor:pointer;min-width:44px}
+.lang button[aria-pressed=true]{background:var(--kesri);color:#fff}
+header{text-align:center;margin:18px 0 30px}
+.ik{font:56px/1 "Noto Serif",serif;color:var(--kesri)}
+h1{font:600 clamp(30px,6vw,42px)/1.1 "Noto Serif",serif;margin:12px 0 10px;text-wrap:balance}
+header p{color:var(--gloss);margin:0 auto;max-width:56ch}
+.item{display:block;text-decoration:none;color:inherit;border:1px solid var(--rule);border-radius:10px;padding:20px 22px;margin:0 0 16px;background:var(--bg);transition:border-color .2s}
+.item:hover,.item:focus-visible{border-color:var(--kesri);outline:none}
+.item h2{font:600 24px/1.2 "Noto Serif",serif;margin:0 0 4px}
+.item .meta{color:var(--gloss);font-size:14px;margin:0 0 14px}
+.sample{display:flex;flex-wrap:wrap;gap:6px 14px;padding:12px 0 4px;border-top:1px solid var(--rule)}
+.w{display:inline-flex;flex-direction:column;align-items:center}
+.g{font:500 12px/1.2 "Noto Sans",sans-serif;color:var(--gloss);margin-bottom:2px}
+.r{font:19px/1.3 "Noto Serif",serif}
+.go{display:inline-block;margin-top:12px;color:var(--kesri);font-weight:600;font-size:15px}
+.pdf{margin:28px 0 0;padding:16px 18px;background:var(--soft);border-radius:10px;font-size:15px}
+.pdf a,footer a{color:inherit;text-underline-offset:2px}
+footer{margin-top:36px;color:var(--gloss);font-size:13px;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><div class="lang" role="group" aria-label="Language"><button type="button" data-l="en">EN</button><button type="button" data-l="ru">RU</button></div></div>
+  <header>
+    <div class="ik" aria-hidden="true">ੴ</div>
+    <h1 data-i="title"></h1>
+    <p data-i="intro"></p>
+  </header>
+  <a class="item" href="jaap-sahib/">
+    <h2 data-i="jaapT"></h2>
+    <p class="meta" data-i="jaapM"></p>
+    <div class="sample" id="sj"></div>
+    <span class="go" data-i="open"></span>
+  </a>
+  <a class="item" href="hanuman-chalisa/">
+    <h2 data-i="chT"></h2>
+    <p class="meta" data-i="chM"></p>
+    <div class="sample" id="sc"></div>
+    <span class="go" data-i="open"></span>
+  </a>
+  <div class="pdf"><span data-i="pdfT"></span> <a href="pdf/jaap-sahib-ru-booklet-A4.pdf" data-i="pdfB"></a> · <a href="pdf/jaap-sahib-ru-A5.pdf" data-i="pdfA"></a></div>
+  <footer><span data-i="foot"></span> <a href="https://github.com/shabados/database">Shabad OS Database</a> (MIT License).</footer>
+</div>
+<script>
+{
+const T={
+ en:{title:'Interlinear Sacred Texts',intro:'Two prayers with a word-for-word gloss above every word and a plain translation after each verse. Switch between English and Russian on every page.',
+  jaapT:'Jaap Sahib',jaapM:'Guru Gobind Singh · Braj Bhasha · 199 stanzas',chT:'Hanumān Chālīsā',chM:'Goswāmī Tulsīdās · Awadhi · 43 verses',open:'Open →',
+  pdfT:'Printable Russian edition of Jaap Sahib:',pdfB:'A4 booklet (PDF)',pdfA:'A5 pages (PDF)',foot:'Gurmukhi source text of Jaap Sahib:'},
+ ru:{title:'Священные тексты с подстрочником',intro:'Две молитвы с пословным переводом над каждым словом и связным переводом после каждого стиха. На каждой странице можно переключить английский и русский.',
+  jaapT:'Джаап Сахиб',jaapM:'Гуру Гобинд Сингх · брадж-бхаша · 199 строф',chT:'Хануман Чалиса',chM:'Госвами Тулсидас · авадхи · 43 стиха',open:'Открыть →',
+  pdfT:'Русское издание Джаап Сахиба для печати:',pdfB:'буклет A4 (PDF)',pdfA:'страницы A5 (PDF)',foot:'Исходный текст Джаап Сахиба на гурмукхи:'}
+};
+const S={
+ en:{sj:[['salutation to You','Namastvañ'],['O Timeless One','akāle.'],['salutation to You','Namastvañ'],['O Merciful One','kripāle.']],
+     sc:[['victory','Jay'],['Hanumān','Hanumān'],['knowledge','gyān'],['virtue','gun'],['ocean','sāgar.']]},
+ ru:{sj:[['поклон Тебе','Намастван'],['Безвременный','акале.'],['поклон Тебе','Намастван'],['Милосердный','кирпале.']],
+     sc:[['слава','Джай'],['Хануман','Хануман'],['знания','гьян'],['добродетели','гун'],['океан','сагар.']]}
+};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let lang=/^ru\b/i.test(navigator.language||'')?'ru':'en';try{const v=localStorage.getItem('home-lang');if(v==='ru'||v==='en')lang=v}catch(e){}
+const render=()=>{const t=T[lang];document.documentElement.lang=lang;document.title=t.title;
+  for(const el of document.querySelectorAll('[data-i]'))el.textContent=t[el.dataset.i];
+  for(const id of ['sj','sc'])document.getElementById(id).innerHTML=S[lang][id].map(([g,r])=>`<span class="w"><span class="g">${esc(g)}</span><span class="r">${esc(r)}</span></span>`).join('');
+  for(const b of document.querySelectorAll('.lang button'))b.setAttribute('aria-pressed',b.dataset.l===lang)};
+for(const b of document.querySelectorAll('.lang button'))b.addEventListener('click',()=>{lang=b.dataset.l;
+  try{localStorage.setItem('home-lang',lang);localStorage.setItem('jaap-lang',lang);localStorage.setItem('chalisa-lang',lang)}catch(e){}render()});
+render();
+}
+</script>
+</body>
+</html>

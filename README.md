@@ -1,0 +1,20 @@
+# Interlinear Sacred Texts
+
+Two prayers presented interlinearly: a word-for-word gloss above every word of the transliterated text, and a plain translation after each verse. Every page switches between **English** and **Russian**.
+
+- **[Jaap Sahib](jaap-sahib/)** — Guru Gobind Singh, Sri Dasam Granth. Braj Bhasha with Sanskrit, Persian and Arabic vocabulary. 199 stanzas.
+- **[Hanuman Chalisa](hanuman-chalisa/)** — Goswami Tulsidas. Awadhi. 2 opening dohas, 40 chaupais, closing doha.
+- **Printable Russian edition of Jaap Sahib:** [A4 booklet](pdf/jaap-sahib-ru-booklet-A4.pdf) (print double-sided, flip on short edge, fold and staple) · [A5 pages](pdf/jaap-sahib-ru-A5.pdf)
+
+## Notes
+
+- English romanization marks long vowels (ā ī ū), retroflex consonants (ṭ ḍ ṇ ṛ) and nasalized vowels (ñ).
+- The Russian (Cyrillic) transliteration follows how the Jaap Sahib is sung, and was corrected by ear against recitation.
+- Glosses follow the original word order exactly; they are a key to the text, not English or Russian sentences.
+- Where commentators differ, one common reading is used. Corrections are welcome via GitHub issues.
+
+## Sources and licences
+
+- The Gurmukhi source text of Jaap Sahib comes from the [Shabad OS Database](https://github.com/shabados/database), © Shabad OS Organization and Contributors, released under the MIT License (see `THIRD-PARTY-NOTICES.md`).
+- The Jaap Sahib (c. 1700) and the Hanuman Chalisa (16th century) are in the public domain.
+- Glosses, translations, transliterations and page design in this repository are original work.
