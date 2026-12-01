@@ -155,7 +155,7 @@ const bind=(id,cls)=>{const el=document.getElementById(id);const set=()=>root.cl
   set();el.addEventListener('change',()=>{keepPos(set);try{localStorage.setItem('jaap-'+id,el.checked?'1':'0')}catch(e){}})};
 bind('tg','hide-g');bind('tt','hide-tr');
 render();
-fetch('data.json').then(r=>r.json()).then(d=>{D=d;render();if(location.hash){const el=document.getElementById(location.hash.slice(1));if(el)el.scrollIntoView()}})
+fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{D=d;render();if(location.hash){const el=document.getElementById(location.hash.slice(1));if(el)el.scrollIntoView()}})
  .catch(()=>{root.innerHTML='<p>Could not load the text. Please reload the page.</p>'});
 }
 
