@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256"><rect width="256" height="256" rx="56" fill="#c25e00"/><svg x="28" y="24" width="200" height="208" viewBox="0 0 200 214" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <g id="kirpan">
+      
+      <path d="M93 168 C 34 166, 12 112, 48 50 C 34 106, 50 150, 94 158 Z" fill="#fff"/>
+      
+      <path d="M86 156 L 100 172" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+      
+      <path d="M96 166 L 121 194" stroke="#fff" stroke-width="7.5" stroke-linecap="round"/>
+      <circle cx="124" cy="198" r="5.5" fill="#fff"/>
+    </g>
+  </defs>
+  
+  <use href="#kirpan"/>
+  <use href="#kirpan" transform="translate(200 0) scale(-1 1)"/>
+  
+  <circle cx="100" cy="112" r="41" fill="none" stroke="#fff" stroke-width="10"/>
+  <circle cx="100" cy="112" r="47.5" fill="none" stroke="#c25e00" stroke-width="2.2"/>
+  <circle cx="100" cy="112" r="34.5" fill="none" stroke="#c25e00" stroke-width="2.2"/>
+  
+  <path d="M100 6 L 112 30 L 110 150 L 100 157 L 90 150 L 88 30 Z" fill="#fff" stroke="#c25e00" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M100 26 L 100 146" stroke="#c25e00" stroke-width="2"/>
+  <rect x="74" y="153" width="52" height="7" rx="3.5" fill="#fff" stroke="#c25e00" stroke-width="1.8"/>
+  <rect x="95.5" y="160" width="9" height="26" rx="2" fill="#fff"/>
+  <circle cx="100" cy="191" r="6.5" fill="#fff"/>
+</svg></svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256"><rect width="256" height="256" rx="56" fill="#c25e00"/><svg x="28" y="24" width="200" height="208" viewBox="0 0 200 214" preserveAspectRatio="xMidYMid meet">
+  
+  <path d="M100 6 C 106 16, 110 22, 100 30 C 90 22, 94 16, 100 6 Z" fill="#fff"/>
+  <rect x="94" y="29" width="12" height="7" rx="2" fill="#fff"/>
+  
+  <ellipse cx="100" cy="72" rx="38" ry="40" fill="#fff"/>
+  <g fill="none" stroke="#c25e00" stroke-width="2.4">
+    <path d="M100 33 C 100 50, 100 95, 100 111"/>
+    <path d="M100 33 C 82 45, 78 98, 100 111"/>
+    <path d="M100 33 C 118 45, 122 98, 100 111"/>
+    <path d="M100 33 C 68 44, 62 100, 100 111"/>
+    <path d="M100 33 C 132 44, 138 100, 100 111"/>
+  </g>
+  <ellipse cx="100" cy="72" rx="38" ry="40" fill="none" stroke="#fff" stroke-width="2"/>
+  
+  <rect x="84" y="110" width="32" height="8" rx="3" fill="#fff"/>
+  <rect x="89" y="120" width="22" height="5" rx="2.5" fill="#fff"/>
+  
+  <rect x="94" y="125" width="12" height="62" rx="3" fill="#fff"/>
+  <g stroke="#c25e00" stroke-width="1.8">
+    <line x1="94" y1="140" x2="106" y2="140"/><line x1="94" y1="145" x2="106" y2="145"/>
+    <line x1="94" y1="168" x2="106" y2="168"/><line x1="94" y1="173" x2="106" y2="173"/>
+  </g>
+  
+  <rect x="90" y="186" width="20" height="6" rx="3" fill="#fff"/>
+  <circle cx="100" cy="200" r="7" fill="#fff"/>
+</svg></svg>
