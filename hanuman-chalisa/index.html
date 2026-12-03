@@ -91,7 +91,7 @@ html{scroll-padding-top:70px}
 @media(max-width:600px){.nav{margin:0 -16px;padding:10px 16px}}
 @media(max-width:360px){.bar label{padding:0 7px;font-size:12.5px;gap:4px}.lang button{padding:0 9px;min-width:38px}}
 .totop{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:9;width:44px;height:44px;border-radius:50%;border:1px solid var(--rule);background:var(--soft);color:var(--ink);display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15);opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s,transform .2s,visibility .2s;padding:0}
-.totop.show{opacity:1;visibility:visible;transform:none}.totop:hover{background:var(--kesri);color:#fff;border-color:var(--kesri)}
+.totop.show{opacity:.6;visibility:visible;transform:none}.totop.show:hover,.totop.show:focus-visible{opacity:1}.totop:hover{background:var(--kesri);color:#fff;border-color:var(--kesri)}
 @media print{.totop{display:none}}
 </style>
 </head>
