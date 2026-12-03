@@ -160,7 +160,7 @@ const bind=(id,cls)=>{const el=document.getElementById(id);const set=()=>root.cl
   set();el.addEventListener('change',()=>{keepPos(set);try{localStorage.setItem(KEY+id,el.checked?'1':'0')}catch(e){}})};
 bind('tg','hide-g');bind('tt','hide-tr');
 render();
-fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{D=d;render();if(location.hash){const el=document.getElementById(location.hash.slice(1));if(el)el.scrollIntoView()}})
+if('scrollRestoration' in history)history.scrollRestoration='manual';const PK='pos:'+location.pathname;let posReady=false;const savePos=()=>{if(!posReady)return;try{const sts=[...document.querySelectorAll('.st')];const el=sts.find(e=>e.getBoundingClientRect().bottom>60);sessionStorage.setItem(PK,JSON.stringify(el&&scrollY>0?{id:el.id,off:el.getBoundingClientRect().top}:{top:1}))}catch(e){}};let posT;addEventListener('scroll',()=>{clearTimeout(posT);posT=setTimeout(savePos,150)},{passive:true});addEventListener('pagehide',savePos);const restorePos=()=>{let p=null;try{p=JSON.parse(sessionStorage.getItem(PK))}catch(e){}const go=()=>{if(p&&p.id){const el=document.getElementById(p.id);if(el)scrollBy(0,el.getBoundingClientRect().top-p.off)}else if(p&&p.top){scrollTo(0,0)}else if(location.hash){const el=document.getElementById(location.hash.slice(1));if(el)el.scrollIntoView()}};go();requestAnimationFrame(go);if(document.fonts)document.fonts.ready.then(()=>{go();posReady=true});else posReady=true;setTimeout(()=>{posReady=true},1500)};fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{D=d;render();restorePos()})
  .catch(()=>{root.innerHTML='<p>Could not load the text. Please reload the page.</p>'});
 }
 
