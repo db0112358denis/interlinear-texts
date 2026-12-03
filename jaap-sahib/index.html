@@ -91,9 +91,14 @@ html{scroll-padding-top:70px}
 @media(max-width:600px){.nav{margin:0 -16px;padding:10px 16px}}
 @media(max-width:360px){.bar label{padding:0 7px;font-size:12.5px;gap:4px}.lang button{padding:0 9px;min-width:38px}}
 u{text-decoration:underline;text-decoration-skip-ink:none;text-underline-offset:.22em;text-decoration-thickness:.07em}
+.totop{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:9;width:44px;height:44px;border-radius:50%;border:1px solid var(--rule);background:var(--soft);color:var(--ink);display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15);opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s,transform .2s,visibility .2s;padding:0}
+.totop.show{opacity:1;visibility:visible;transform:none}.totop:hover{background:var(--kesri);color:#fff;border-color:var(--kesri)}
+@media print{.totop{display:none}}
 </style>
 </head>
 <body>
+<button class="totop" id="totop" type="button" aria-label="Back to top"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
 <div class="wrap" id="top">
 <header>
   <h1 data-i="title">Jaap Sahib</h1>
@@ -130,7 +135,7 @@ const group=ls=>{const out=[];let run=[],np=0;const flush=()=>{if(run.length){ou
   flush();return out.join('')};
 const render=()=>{
   const t=T[lang];document.documentElement.lang=lang;document.title=t.title;
-  for(const el of document.querySelectorAll('[data-i]'))el.textContent=t[el.dataset.i];
+  for(const el of document.querySelectorAll('[data-i]'))el.textContent=t[el.dataset.i];{const tt=document.getElementById('totop');if(tt)tt.setAttribute('aria-label',t.back)}
   document.getElementById('notes').innerHTML=t.notes.map(n=>`<li>${n}</li>`).join('');
   for(const b of document.querySelectorAll('.lang button'))b.setAttribute('aria-pressed',b.dataset.l===lang);
   if(!D)return;
@@ -169,5 +174,6 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
 for(const ev of ['click','touchend','keydown'])document.addEventListener(ev,keepAwake,{passive:true});
 }
 </script>
+<script>(()=>{const b=document.getElementById('totop');const f=()=>b.classList.toggle('show',scrollY>600);addEventListener('scroll',f,{passive:true});f();b.addEventListener('click',()=>scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}));})();</script>
 </body>
 </html>
