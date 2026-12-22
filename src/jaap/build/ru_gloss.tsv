@@ -104,79 +104,68 @@ Nameless One	Безымянный
 Narayan	Нараян
 Never toppled	Несвергаемый
 Nourisher	Питающий
-O Abodeless One	Бездомный
-O All-pervading One	Всепроникающий
-O Beginningless One	Безначальный
-O Beloved	Возлюбленный
-O Bodiless One	Бестелесный
-O Bountiful One	Щедрый
-O Casteless One	Внекастовый
-O Colourless One	Бесцветный
-O Compassionate One	Сострадательный
-O Creator	Творец
-O Deathless One	Бессмертный
-O Deedless One	Вне деяний
-O Desireless One	Бесстрастный
-O Destroyer	Разрушитель
-O Divine One	Божественный
-O Doubtless One	Вне сомнений
-O Enjoyer of all	Вкушающий всё
-O Eternal Spouse	Вечный Супруг
-O Fearless One	Бесстрашный
-O Formless One	Бесформенный
-O Garbless One	Без облачения
-O Gracious One	Милостивый
-O Great One	Великий
-O Immovable One	Недвижимый
-O Imperishable One	Нетленный
-O Inaccessible One	Недостижимый
-O Incomparable One	Несравненный
-O Indestructible One	Неразрушимый
-O Infinite One	Бесконечный
-O Limitless One	Беспредельный
-O Lord of the three aims	Владыка трёх целей
-O Loveliest One	Прекраснейший
-O Many	Многий
-O Masterless One	Без господина
-O Merciful One	Милосердный
-O Mysterious One	Таинственный
-O Nameless One	Безымянный
-O One	Единый
-O One beyond account	Неописуемый
-O One beyond affliction	Вне страданий
-O One beyond creeds	Вне вероучений
-O One beyond decay	Нестареющий
-O One beyond deeds	Вне деяний
-O One beyond harm	Неуязвимый
-O One beyond the elements	Вне стихий
-O One honoured in three worlds	Чтимый в трёх мирах
-O One in union with all	Единый со всем
-O One never toppled	Несвергаемый
-O One without consort	Без супруги
-O One without country	Без страны
-O One without garb	Без облачения
-O One without kin	Без родни
-O One without lineage	Без рода
-O One without religion	Вне религий
-O Placeless One	Без места
-O Purifier	Очищающий
-O Sorrowless One	Беспечальный
-O Support of the waters	Опора вод
-O Timeless One	Вневременный
-O Treasure	Сокровище
-O Unborn One	Нерождённый
-O Unbound One	Несвязанный
-O Unbreakable One	Несокрушимый
-O Unconquered One	Непобедимый
-O Uncreated One	Несотворённый
-O Unfathomable One	Непостижимый
-O Uninstalled One	Никем не утверждённый
-O Unpierceable One	Непронзаемый
-O Unseen One	Незримый
-O Unshakeable One	Непоколебимый
-O Unsupported One	Без опоры
-O Unsustained One	Никем не хранимый
-O Wondrous One	Дивный
+Abodeless One	Бездомный
+All-pervading One	Всепроникающий
+Beginningless One	Безначальный
+Beloved	Возлюбленный
+Casteless One	Внекастовый
+Colourless One	Бесцветный
+Compassionate One	Сострадательный
+Deathless One	Бессмертный
+Deedless One	Вне деяний
+Divine One	Божественный
+Doubtless One	Вне сомнений
+Enjoyer of all	Вкушающий всё
+Eternal Spouse	Вечный Супруг
+Fearless One	Бесстрашный
+Formless One	Бесформенный
+Garbless One	Без облачения
+Gracious One	Милостивый
+Immovable One	Недвижимый
+Imperishable One	Нетленный
+Inaccessible One	Недостижимый
+Incomparable One	Несравненный
+Indestructible One	Неразрушимый
+Infinite One	Бесконечный
+Limitless One	Беспредельный
+Loveliest One	Прекраснейший
+Many	Многий
+Masterless One	Без господина
+Merciful One	Милосердный
+Mysterious One	Таинственный
+One beyond account	Неописуемый
+One beyond affliction	Вне страданий
+One beyond creeds	Вне вероучений
+One beyond decay	Нестареющий
+One beyond deeds	Вне деяний
+One beyond harm	Неуязвимый
+One beyond the elements	Вне стихий
+One honoured in three worlds	Чтимый в трёх мирах
+One in union with all	Единый со всем
+One never toppled	Несвергаемый
+One without consort	Без супруги
+One without country	Без страны
+One without garb	Без облачения
+One without kin	Без родни
+One without lineage	Без рода
+One without religion	Вне религий
+Placeless One	Без места
+Purifier	Очищающий
+Sorrowless One	Беспечальный
+Support of the waters	Опора вод
+Timeless One	Вневременный
+Unborn One	Нерождённый
+Unbound One	Несвязанный
+Unbreakable One	Несокрушимый
+Unconquered One	Непобедимый
+Uncreated One	Несотворённый
+Unfathomable One	Непостижимый
+Uninstalled One	Никем не утверждённый
+Unpierceable One	Непронзаемый
+Unshakeable One	Непоколебимый
+Unsupported One	Без опоры
+Unsustained One	Никем не хранимый
+Wondrous One	Дивный
 Oankar	Оанкар
 Om	Ом
 One	Единый
@@ -664,7 +653,7 @@ that	что
 the	тот
 the Destroyer	Разрушитель
 the Form	Образ
-the Friend	Друг
+Friend	Друг
 the King	Царь
 the Light	Свет
 the Lord	Господь
@@ -748,13 +737,17 @@ world	мир
 worlds	миров
 wrathful	грозный
 yantras	янтры
-O Immaterial One	Невещественный
+Immaterial One	Невещественный
 truly eternal	воистину вечный
 at all times	во все времена
 changeable	переменчивый
 ever steadfast	вечно стойкий
-O Unconquerable One	Непобедимый
+Unconquerable One	Непобедимый
 existence	бытия
 Sky	Небо
 Akash	Акаша
 Ether	Эфир
+Not-One	Неединый
+Wealth	Богатство
+Word	Слово
+unvexed	негневливый
