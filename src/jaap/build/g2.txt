@@ -56,8 +56,8 @@ salutation / all / yantras
 salutation / of all / Beholder
 salutation / of all / Attractor
 salutation / in all / colours
-of three worlds / Limbless One
-= Salutation to the Beholder of all, the Attractor of all; salutation to the One in every colour, destroyer of the three worlds, without limbs.
+of three worlds / Bodiless One
+= Salutation to the Beholder of all, the Attractor of all; salutation to the One in every colour, destroyer of the three worlds, without body.
 #72
 salutation / of life / Life
 salutation / of seeds / Seed
@@ -91,7 +91,7 @@ of all / Life
 of all / Protection
 of all / Enjoyer
 of all / Uniter
-= The Life of all, the Protection of all; the Enjoyer of all, joined with all.
+= The Life of all, the Protection of all; the Enjoyer of all, the Uniter of all.
 #78
 of all / God
 of all / Mystery
@@ -137,9 +137,9 @@ pride / crusher / wicked / destroyer / liberation / giver / works
 #85
 self / Form / profound / beyond praise / one / Being / ascetic
 pride / crusher / all / destroyer / primal / Form / unborn
-limb / without / unbreakable / selfless / one / Being / boundless
+body / without / unbreakable / selfless / one / Being / boundless
 all / able / all / destroying / all / of / Sustainer
-= Self-existent, profound beyond all praise, the one ascetic Being; crusher of pride, destroyer of all, the primal unbegotten Form. Without limbs, unbreakable, beyond self, the one boundless Being; able to do all, destroying all and sustaining all.
+= Self-existent, profound beyond all praise, the one ascetic Being; crusher of pride, destroyer of all, the primal unbegotten Form. Without body, unbreakable, beyond self, the one boundless Being; able to do all, destroying all and sustaining all.
 #86
 all / knowing / all / destroying / all / from / beyond garb
 all / scriptures / not / know / whose / form / colour / and / outline
@@ -150,7 +150,7 @@ millions / Smritis / Puranas / Shastras / not / come / He / in mind
 virtues / hosts / generous
 glory / boundless
 seat / unbreakable
-likeness / limbless
+likeness / bodiless
 = Generous with countless virtues, of boundless glory; of unshakeable seat, praised beyond all flesh.
 #88
 self-illumined / Light
@@ -301,7 +301,7 @@ that / everywhere / in lands
 that / everywhere / in garbs
 that / everywhere / King
 that / everywhere / Adorner
-= That You are in every land and every garb; that You reign everywhere and adorn everything.
+= That You are in every land and every garb; that You reign everywhere and adorn everywhere.
 #113
 that / everywhere / in faiths
 that / everywhere / absorbed
@@ -322,7 +322,7 @@ that / everywhere / beholding
 = That You destroy everywhere and go everywhere; that You wear every guise and see everything.
 #116
 that / everywhere / Doer
-that / everywhere / Ruler
+that / everywhere / King
 that / everywhere / Consumer
 that / everywhere / Nourisher
 = That You act everywhere and rule everywhere; that You consume and nourish everywhere.
@@ -352,16 +352,16 @@ that / Master / of speech
 = That You hold all powers and are supremely wise; that You are all-knowing, the Master of speech.
 #121
 that / beauty / embodied / (You) are
-all / turn to You / (You) are
+to all / attentive / (You) are
 ever / abiding
 progeny / perpetual
-= That You are beauty itself, to whom all turn; ever abiding in peace, Your creation unending.
+= That You are beauty itself, attentive to all; ever abiding in peace, Your creation unending.
 #122
 of enemies / Vanquisher
 of the poor / Protector
 of the highest / Abode
 earth / and heavens
-= Vanquisher of foes, Protector of the poor; Your abode is the highest, pervading earth and heaven.
+= Vanquisher of enemies, Protector of the poor; Your abode is the highest, pervading earth and heaven.
 #123
 discerning / all
 of considerateness / Treasure
@@ -372,8 +372,8 @@ Provider / certain
 countless / waves / (You) are
 mysterious / (You) are / unbreakable / (You) are
 of the dear / Cherisher / (You) are
-of foes / Exactor of tribute / (You) are
-= You are an ocean of countless waves, mysterious and unbreakable; You cherish Your beloved ones and humble the foe.
+of enemies / Exactor of tribute / (You) are
+= You are an ocean of countless waves, mysterious and unbreakable; You cherish Your beloved ones and humble the enemy.
 #125
 inexpressible / Form / (You) are
 beyond three qualities / glory / (You) are
@@ -395,9 +395,9 @@ unfathomable / (You) are / incomparable / (You) are
 #128
 Om / primal / Form
 beginningless / Form
-limbless / nameless
+bodiless / nameless
 of three qualities destroyer / of three desires free
-= Om, the primal Form, Form without beginning; without limbs or name, beyond the three qualities and their desires.
+= Om, the primal Form, Form without beginning; without body or name, beyond the three qualities and their desires.
 #129
 three aims / three-afflictions destroyer
 indestructible / unfathomable

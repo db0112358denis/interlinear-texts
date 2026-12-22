@@ -3,7 +3,7 @@
 "1": [
 {
 "g": "ਚਕ੍ਰ ਚਿਹਨ ਅਰੁ ਬਰਨ ਜਾਤਿ ਅਰੁ ਪਾਤਿ ਨਹਿਨ ਜਿਹ ॥",
-"r": "Chakar chehan ar barn jaat ar paat nahin jeh."
+"r": "Chakkr chehan ar barn jaat ar paat nahin jeh."
 },
 {
 "g": "ਰੂਪ ਰੰਗ ਅਰੁ ਰੇਖ ਭੇਖ ਕੋਊ ਕਹਿ ਨ ਸਕਤਿ ਕਿਹ ॥",
@@ -219,7 +219,7 @@
 "21": [
 {
 "g": "21. ਨਮਸਤਸਤੁ ਦੇਵੈ ॥ ਨਮਸਤੰ ਅਭੇਵੈ ॥",
-"r": "Namastast deve. Namastang abheve."
+"r": "Namastast devai. Namastang abhevai."
 },
 {
 "g": "ਨਮਸਤੰ ਅਜਨਮੇ ॥ਨਮਸਤੰ ਸੁਬਨਮੇ ॥21॥",
@@ -239,7 +239,7 @@
 "23": [
 {
 "g": "23. ਨਮੋ ਕਾਲ ਕਾਲੇ ॥ ਨਮਸਤਸਤੁ ਦਿਆਲੇ ॥",
-"r": "Namo kaal kale. Namastast diaale."
+"r": "Namo kaal kaale. Namastast diaale."
 },
 {
 "g": "ਨਮਸਤੰ ਅਬਰਨੇ ॥ ਨਮਸਤੰ ਅਮਰਨੇ ॥23॥",
@@ -469,7 +469,7 @@
 "46": [
 {
 "g": "46. ਅਨੰਗੀ ਅਨਾਥੇ ॥ ਨ੍ਰਿਸੰਗੀ ਪ੍ਰਮਾਥੇ ॥",
-"r": "Anangi anaathe. Nrisange pramaathe."
+"r": "Anangee anaathe. Nrisangee pramaathe."
 },
 {
 "g": "ਨਮੋ ਭਾਨ ਭਾਨੇ ॥ ਨਮੋ ਮਾਨ ਮਾਨੇ ॥46॥",
@@ -509,7 +509,7 @@
 "50": [
 {
 "g": "50. ਕਲੰਕੰ ਬਿਨਾ ਨੇਕਲੰਕੀ ਸਰੂਪੇ ॥",
-"r": "Kalankang binaa ne kalanki saroope."
+"r": "Kalankang binaa ne kalankee saroope."
 },
 {
 "g": "ਨਮੋ ਰਾਜ ਰਾਜੇਸ੍ਵਰੰ ਪਰਮ ਰੂਪੇ ॥50॥",
@@ -533,7 +533,7 @@
 },
 {
 "g": "ਨਮੋ ਪਰਮ ਗਿਆਤਾ ॥ ਨਮੋ ਲੋਕ ਮਾਤਾ ॥੯॥੫੨॥",
-"r": "Namo param giaata. Namo lok maata."
+"r": "Namo param giaataa. Namo lok maataa."
 }
 ],
 "53": [
@@ -563,7 +563,7 @@
 },
 {
 "g": "ਨਮੋ ਸਾਹ ਸਾਹੰ ॥ ਨਮੋ ਭੂਪ ਭੂਪੇ ॥55॥",
-"r": "Namo sah saahang, namo bhoop bhoope."
+"r": "Namo saah saahang, namo bhoop bhoope."
 }
 ],
 "56": [
@@ -593,7 +593,7 @@
 },
 {
 "g": "ਅਨੂਪੇ ਅਰੂਪੇ ਸਮਸਤੁਲ ਨਿਵਾਸੀ ॥58॥",
-"r": "Anoope, aroope, samastul nivaase."
+"r": "Anoope, aroope, samastul nivaasee."
 }
 ],
 "59": [
@@ -613,7 +613,7 @@
 },
 {
 "g": "ਸਦਾ ਸਰਬਦਾ ਸਿਧਿ ਦਾਤਾ ਦਿਆਲੰ ॥60॥",
-"r": "Sadaa sarbdaa sidh daataa diaalang."
+"r": "Sadaa sarabdaa sidh daataa diaalang."
 }
 ],
 "61": [
@@ -743,7 +743,7 @@
 },
 {
 "g": "ਸਦਾ ਸਰਬਦਾ ਰਿਧਿ ਸਿਧੰ ਨਿਵਾਸੀ ॥73॥",
-"r": "Sadaa sarabdaa ridh sidhang nivaasi."
+"r": "Sadaa sarabdaa ridh sidhang nivaasee."
 }
 ],
 "74": [
@@ -769,7 +769,7 @@
 "76": [
 {
 "g": "76. ਸਰਬੰ ਦਾਤਾ ॥ ਸਰਬੰ ਗਿਆਤਾ ॥",
-"r": "Sarbang daata. Sarbang giaataa."
+"r": "Sarbang daataa. Sarbang giaataa."
 },
 {
 "g": "ਸਰਬੰ ਭਾਨੇ ॥ ਸਰਬੰ ਮਾਨੇ ॥76॥",
@@ -829,7 +829,7 @@
 },
 {
 "g": "ਜਤ੍ਰ ਤਤ੍ਰ ਦਿਸਾ ਵਿਸਾ ਹੁਇ ਫੈਲਿਓ ਅਨੁਰਾਗ ॥80॥",
-"r": "Jattr tattr, disaa visaa, hue falleo anuraag."
+"r": "Jattr tattr, disaa visaa, hue failio anuraag."
 }
 ],
 "81": [
@@ -839,7 +839,7 @@
 },
 {
 "g": "ਸਰਬ ਮਾਨ ਸਰਬਤ੍ਰ ਮਾਨ ਸਦੈਵ ਮਾਨਤ ਤਾਹਿ ॥",
-"r": "Sarab maan, sarbattr maan, sadev maanat taahi."
+"r": "Sarab maan, sarbattr maan, sadaiv maanat taahi."
 },
 {
 "g": "ਏਕ ਮੂਰਤਿ ਅਨੇਕ ਦਰਸਨ ਕੀਨ ਰੂਪ ਅਨੇਕ ॥",
@@ -871,7 +871,7 @@
 "83": [
 {
 "g": "83. ਲੋਕ ਚਉਦਹ ਕੇ ਬਿਖੈ ਜਗ ਜਾਪਹੀ ਜਿਹ ਜਾਪੁ ॥",
-"r": "Lok chaudah ke bikhe, jag jaaphee jeh jaap."
+"r": "Lok chaudah ke bikhai, jag jaaphee jeh jaap."
 },
 {
 "g": "ਆਦਿ ਦੇਵ ਅਨਾਦਿ ਮੂਰਤਿ ਥਾਪਿਓ ਸਬੈ ਜਿਹ ਥਾਪੁ ॥",
@@ -1003,11 +1003,11 @@
 "93": [
 {
 "g": "93. ਆਲਿਸ੍ਯ ਕਰਮ ॥ ਆਦ੍ਰਿਸ੍ਯ ਧਰਮ ॥",
-"r": "Alisya karam. Adrisya dharam."
+"r": "Aalisya karam. Aadrisya dharam."
 },
 {
 "g": "ਸਰਬਾ ਭਰਣਾਢ੍ਯ ॥ ਅਨਡੰਡ ਬਾਢ੍ਯ ॥93॥",
-"r": "Sarbaa bharnadhya. Andand baadhya."
+"r": "Sarbaa bharnaadhya. Andand baadhya."
 }
 ],
 "94": [
@@ -1153,7 +1153,7 @@
 "108": [
 {
 "g": "108. ਕਿ ਰੋਜੀ ਰਜਾਕੈ ॥ ਰਹੀਮੈ ਰਿਹਾਕੈ ॥",
-"r": "Ke rozee razaakai. Raheemai rihaake."
+"r": "Ke rozee razaakai. Raheemai rihaakai."
 },
 {
 "g": "ਕਿ ਪਾਕ ਬਿਐਬ ਹੈਂ ॥ ਕਿ ਗੈਬੁਲ ਗੈਬ ਹੈਂ ॥108॥",
@@ -1163,11 +1163,11 @@
 "109": [
 {
 "g": "109. ਕਿ ਅਫਵੁਲ ਗੁਨਾਹ ਹੈਂ ॥ ਕਿ ਸਾਹਾਨ ਸਾਹ ਹੈਂ ॥",
-"r": "Ke afvul gunaah haiñ. Ke shaahaan shah haiñ."
+"r": "Ke afvul gunaah haiñ. Ke shaahaan shaah haiñ."
 },
 {
 "g": "ਕਿ ਕਾਰਨ ਕੁਨਿੰਦ ਹੈਂ ॥ ਕਿ ਰੋਜੀ ਦਿਹਿੰਦ ਹੈਂ ॥109॥",
-"r": "Ke kaaran kunind haiñ. Ke rozi dihand haiñ."
+"r": "Ke kaaran kunind haiñ. Ke rozee dihand haiñ."
 }
 ],
 "110": [
@@ -1217,7 +1217,7 @@
 },
 {
 "g": "ਕਿ ਸਰਬਤ੍ਰ ਕਾਲੈ ॥ ਕਿ ਸਰਬਤ੍ਰ ਪਾਲੈ ॥114॥",
-"r": "Ke sarbattr kaale. Ke sarbattr paale."
+"r": "Ke sarbattr kaalai. Ke sarbattr paalai."
 }
 ],
 "115": [
@@ -1237,7 +1237,7 @@
 },
 {
 "g": "ਕਿ ਸਰਬਤ੍ਰ ਸੋਖੈ ॥ ਕਿ ਸਰਬਤ੍ਰ ਪੋਖੈ ॥116॥",
-"r": "Ke sarbattr sokhe. Ke sarbattr pokhe."
+"r": "Ke sarbattr sokhai. Ke sarbattr pokhai."
 }
 ],
 "117": [
@@ -1317,7 +1317,7 @@
 },
 {
 "g": "ਅਜੀਜਲ ਨਿਵਾਜ ਹੈਂ ॥ਗਨੀਮੁਲ ਖਿਰਾਜ ਹੈਂ ॥124॥",
-"r": "Azeezul nivaaj haiñ. Ganeemul khiraaj haiñ."
+"r": "Azeezul nivaaz haiñ. Ganeemul khiraaj haiñ."
 }
 ],
 "125": [
@@ -1347,17 +1347,17 @@
 },
 {
 "g": "ਨ੍ਰਿਬਾਧ ਸਰੂਪ ਹੈਂ ॥ਅਗਾਧ ਅਨੂਪ ਹੈਂ ॥127॥",
-"r": "Nirbaadh saroop haiñ. Agaadh haiñ. Anoop haiñ."
+"r": "Nribaadh saroop haiñ. Agaadh haiñ. Anoop haiñ."
 }
 ],
 "128": [
 {
 "g": "128. ਓਅੰ ਆਦਿ ਰੂਪੇ ॥ ਅਨਾਦਿ ਸਰੂਪੇ ॥",
-"r": "Oang aad roopai. Anaad saroopai."
+"r": "Oang aad roope. Anaad saroopai."
 },
 {
 "g": "ਅਨੰਗੀ ਅਨਾਮੇ ॥ ਤ੍ਰਿਭੰਗੀ ਤ੍ਰਿਕਾਮੇ ॥128॥",
-"r": "Anangi anaame. Tribhangee trikaame."
+"r": "Anangee anaame. Tribhangee trikaame."
 }
 ],
 "129": [
@@ -1413,7 +1413,7 @@
 "134": [
 {
 "g": "134. ਅਭਰਮ ਹੈਂ ॥ ਅਕਰਮ ਹੈਂ ॥",
-"r": "Abharm haiñ. Akarm haiñ."
+"r": "Abharam haiñ. Akaram haiñ."
 },
 {
 "g": "ਅਨਾਦਿ ਹੈਂ ॥ ਜੁਗਾਦਿ ਹੈਂ ॥134॥",
@@ -1423,7 +1423,7 @@
 "135": [
 {
 "g": "135. ਅਜੈ ਹੈਂ ॥ ਅਬੈ ਹੈਂ ॥",
-"r": "Ajai haiñ. Abhai haiñ."
+"r": "Ajai haiñ. Abai haiñ."
 },
 {
 "g": "ਅਭੂਤ ਹੈਂ ॥ ਅਧੂਤ ਹੈਂ ॥135॥",
@@ -1523,7 +1523,7 @@
 "145": [
 {
 "g": "145. ਨਮੋ ਨਰਕ ਨਾਸੇ ॥ ਸਦੈਵੰ ਪ੍ਰਕਾਸੇ ॥",
-"r": "Namo narak naase. Sadevang prakaase."
+"r": "Namo narak naase. Sadaivang prakaase."
 },
 {
 "g": "ਅਨੰਗੰ ਸਰੂਪੇ ॥ ਅਭੰਗੰ ਬਿਭੂਤੇ ॥145॥",
@@ -1553,7 +1553,7 @@
 "148": [
 {
 "g": "148. ਨ ਪੋਤ੍ਰੈ ਨ ਪੁਤ੍ਰੈ ॥ ਨ ਸਤ੍ਰੈ ਨ ਮਿਤ੍ਰੈ ॥",
-"r": "Na potrai na putrai. Na satrai na mitrai."
+"r": "Na potrai na putrai. Na sattrai na mitrai."
 },
 {
 "g": "ਨ ਤਾਤੈ ਨ ਮਾਤੈ ॥ ਨ ਜਾਤੈ ਨ ਪਾਤੈ ॥148॥",
@@ -1637,7 +1637,7 @@
 },
 {
 "g": "ਤਮਾਮੁਲ ਤਮੀਜ ਹੈਂ ॥ ਸਮਸਤੁਲ ਅਜੀਜ ਹੈਂ ॥156॥",
-"r": "Tamamul tameez haiñ. Samastul azeez haiñ."
+"r": "Tamaamul tameez haiñ. Samastul azeez haiñ."
 }
 ],
 "157": [
@@ -1713,7 +1713,7 @@
 "164": [
 {
 "g": "164. ਅਨਛਿਜ ਅੰਗ ॥ ਆਸਨ ਅਭੰਗ ॥",
-"r": "Anchhij ang. Aasan abhang."
+"r": "Anchhijj ang. Aasan abhang."
 },
 {
 "g": "ਉਪਮਾ ਅਪਾਰ ॥ ਗਤਿ ਮਿਤਿ ਉਦਾਰ ॥164॥",
@@ -1737,7 +1737,7 @@
 },
 {
 "g": "ਆਜਾਨ ਬਾਹੁ ॥ ਏਕੈ ਸਦਾਹੁ ॥166॥",
-"r": "Aajan baahu. Ekai sadaahu."
+"r": "Aajaan baahu. Ekai sadaahu."
 }
 ],
 "167": [
@@ -1877,13 +1877,13 @@
 },
 {
 "g": "ਨਰ ਨਾਇਕ ਹੈਂ ॥ ਖਲ ਘਾਇਕ ਹੈਂ ॥180॥",
-"r": "Nar naik haiñ. Khal ghaaik haiñ."
+"r": "Nar naaik haiñ. Khal ghaaik haiñ."
 }
 ],
 "181": [
 {
 "g": "181. ਬਿਸ੍ਵੰਭਰ ਹੈਂ ॥ ਕਰੁਣਾਲਯ ਹੈਂ ॥",
-"r": "Bisvanbhar haiñ. Karunaalaaya haiñ."
+"r": "Bisvanbhar haiñ. Karunaalaya haiñ."
 },
 {
 "g": "ਨ੍ਰਿਪ ਨਾਇਕ ਹੈਂ ॥ ਸਰਬ ਪਾਇਕ ਹੈਂ ॥181॥",
@@ -1927,7 +1927,7 @@
 },
 {
 "g": "ਨਮੋ ਰਾਜ ਰਾਜੇ ਨਮੋ ਇੰਦ੍ਰ ਇੰਦ੍ਰੇ ॥",
-"r": "Namo raj raaje. Namo Indr indre."
+"r": "Namo raaj raaje. Namo Indr indre."
 },
 {
 "g": "ਨਮੋ ਅੰਧਕਾਰੇ ਨਮੋ ਤੇਜ ਤੇਜੇ ॥",
@@ -1949,7 +1949,7 @@
 },
 {
 "g": "ਨਮੋ ਜੋਗ ਜੋਗੇ ਨਮੋ ਗਿਆਨ ਗਿਆਨੇ ॥",
-"r": "Namo jog joge. Namo gian giaane."
+"r": "Namo jog joge. Namo giaan giaane."
 },
 {
 "g": "ਨਮੋ ਮੰਤ੍ਰ ਮੰਤ੍ਰੇ ਨਮੋ ਧਿਆਨ ਧਿਆਨੇ ॥186॥",
@@ -1967,7 +1967,7 @@
 },
 {
 "g": "ਨਮੋ ਕਲਹ ਕਰਤਾ ਨਮੋ ਸਾਂਤਿ ਰੂਪੇ ॥",
-"r": "Namo kalah kartaa. Namo shaant roope,"
+"r": "Namo kalah kartaa. Namo saant roope,"
 },
 {
 "g": "ਨਮੋ ਇੰਦ੍ਰ ਇੰਦ੍ਰੇ ਅਨਾਦੰ ਬਿਭੂਤੇ ॥187॥",
@@ -2065,15 +2065,15 @@
 },
 {
 "g": "ਕਰੀਮੁਲ ਕੁਨਿੰਦਾ ਸਮਸਤੁਲ ਨਿਵਾਸੀ ॥",
-"r": "Kareemul kuninda. Samastul nivaasee."
+"r": "Kareemul kunindaa. Samastul nivaasee."
 },
 {
 "g": "ਅਜਾਇਬ ਬਿਭੂਤੇ ਗਜਾਇਬ ਗਨੀਮੇ ॥",
-"r": "Ajaib bibhoote. Gajaaib ganeeme."
+"r": "Ajaaib bibhoote. Gajaaib ganeeme."
 },
 {
 "g": "ਹਰੀਅੰ ਕਰੀਅੰ ਕਰੀਮਲੁ ਰਹੀਮੇ ॥198॥",
-"r": "Hareeang kareeang. Kareemul rahime."
+"r": "Hareeang kareeang. Kareemul raheeme."
 }
 ],
 "199": [
@@ -2087,7 +2087,7 @@
 },
 {
 "g": "ਦੁਕਾਲੰ ਪ੍ਰਣਾਸੀ ਦਿਆਲੰ ਸਰੂਪੇ ॥",
-"r": "Dukaalang pranaasee. Dialang saroope."
+"r": "Dukaalang pranaasee. Diaalang saroope."
 },
 {
 "g": "ਸਦਾ ਅੰਗ ਸੰਗੇ ਅਭੰਗੰ ਬਿਭੂਤੇ ॥199॥",

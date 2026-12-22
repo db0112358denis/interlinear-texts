@@ -1,9 +1,9 @@
 #133
 unbreakable / (You) are
-limbless / (You) are
+bodiless / (You) are
 garbless / (You) are
 beyond account / (You) are
-= You are unbreakable and limbless; You wear no garb and are indescribable.
+= You are unbreakable and bodiless; You wear no garb and are indescribable.
 #134
 beyond doubt / (You) are
 beyond deeds / (You) are
@@ -48,10 +48,10 @@ beginningless / (You) are
 = You are not subject to birth and without bottom; beyond counting, without beginning.
 #141
 changeable / (You) are
-ever steadfast / (You) are
+eternal / (You) are
 casteless / (You) are
 free / (You) are
-= You are changeable, yet ever steadfast; without caste, free.
+= You are changeable, yet eternal; without caste, free.
 #142
 of all / Destroyer
 to all / Going
@@ -69,13 +69,13 @@ in all / deeds
 in all / faiths
 with all / united
 of all / Liberated
-= Present in every deed and every faith; joined with all, yet free of all.
+= Present in every deed and every faith; uniting all, liberating all.
 #145
 salutation / hell / Destroyer
 ever / shining
-limbless / Form
+bodiless / Form
 unbreakable / Glory
-= Salutation to the Destroyer of hell, ever shining; the limbless Form, the unbreakable Glory.
+= Salutation to the Destroyer of hell, ever shining; the bodiless Form, the unbreakable Glory.
 #146
 of destroyers / Destroyer
 ever / of all / Companion
@@ -83,11 +83,11 @@ unfathomable / Form
 unhindered / Glory
 = Destroyer of destroyers, ever companion of all; unfathomable Form, unlimited Glory.
 #147
-limbless / nameless
+bodiless / nameless
 of three worlds destroyer / of three desires free
 indestructible / Form
 in all limbs / incomparable
-= Limbless and nameless, beyond the three worlds and their desires; indestructible Form, present in every limb, beyond compare.
+= Bodiless and nameless, beyond the three worlds and their desires; indestructible Form, present in every limb, beyond compare.
 #148
 no / grandson / no / son
 no / enemy / no / friend
@@ -119,17 +119,17 @@ of grace / perfection / (You) are
 that / of beauty / splendour / (You) are
 = That You give sustenance, the Provider and Liberator; perfect in grace, the splendour of beauty.
 #153
-of foes / Exactor of tribute / (You) are
+of enemies / Exactor of tribute / (You) are
 of the poor / Cherisher / (You) are
 of enemies / Breaker / (You) are
 of fear / Dispeller / (You) are
-= You humble the foe and cherish the poor; You break the enemy and dispel all fear.
+= You humble the enemy and cherish the poor; You break the foe and dispel all fear.
 #154
 of blemish / Destroyer / (You) are
 in all / dwelling / (You) are
-by foes / unconquerable / (You) are
+unconquerable / by enemies / (You) are
 Provider / Merciful / (You) are
-= You destroy all blemish and dwell in all; no foe can conquer You, the merciful Provider.
+= You destroy all blemish and dwell in all; no enemy can conquer You, the merciful Provider.
 #155
 of all / tongues / (You) are
 that / Lord / of glory / (You) are
@@ -163,9 +163,9 @@ that / boundless / Glory / (You) are
 #160
 that / boundless / expanse / (You) are
 that / self- / illumined / (You) are
-that / unmoving / limbless / (You) are
+that / unmoving / bodiless / (You) are
 that / boundless / unbreakable / (You) are
-= That Your expanse is boundless, that You are self-illumined; unmoving and limbless, boundless and unbreakable.
+= That Your expanse is boundless, that You are self-illumined; unmoving and bodiless, boundless and unbreakable.
 #161
 sages / in mind / bow
 virtues / hosts / ever
@@ -251,17 +251,17 @@ in all / near / (You) are
 of all / Destroyer / (You) are
 = You sustain all and make all; You are near to all and destroy all.
 #175
-mine of mercy / (You) are
+bestower of mercy / (You) are
 sustainer of the universe / (You) are
 Lord of all / (You) are
 Lord of the world / (You) are
-= You are the mine of mercy, sustainer of the universe; Lord of all, Lord of the world.
+= You are the bestower of mercy, sustainer of the universe; Lord of all, Lord of the world.
 #176
 life of the universe / (You) are
 wicked / destroyer / (You) are
 beyond / than / beyond / (You) are
-mine of mercy / (You) are
-= You are the life of the universe, destroyer of the wicked; beyond the beyond, the mine of mercy.
+bestower of mercy / (You) are
+= You are the life of the universe, destroyer of the wicked; beyond the beyond, bestower of mercy.
 #177
 unrecited / recitation / (You) are
 uninstalled / installed / (You) are
@@ -270,7 +270,7 @@ deathless / (and) deathless / (You) are
 = You are the silent prayer; established by none, yet establishing all; the uncreated Creator, deathless yet Death.
 #178
 deathless / (and) deathless / (You) are
-mercy / embodied / (You) are
+mercy / doer / (You) are
 unmade / made / (You) are
 earth / sustaining / (You) are
 = You are deathless yet Death, mercy embodied; the uncreated Creator, the support of the earth.
@@ -281,11 +281,11 @@ unmade / made / (You) are
 deathless / (and) deathless / (You) are
 = You are the Lord of nectar, the Supreme Lord; the uncreated Creator, deathless yet Death.
 #180
-wondrous / Form / (You) are
+of wonders / doer / (You) are
 deathless / immortal / (You) are
 of men / Leader / (You) are
 wicked / destroyer / (You) are
-= Your Form is wondrous; You are deathless, and You are the Amrit itself, the nectar of immortality; Leader of men, destroyer of the wicked.
+= You are the doer of wonders; You are deathless, and You are the Amrit itself, the nectar of immortality; Leader of men, destroyer of the wicked.
 #181
 sustainer of the universe / (You) are
 house of mercy / (You) are
@@ -293,11 +293,11 @@ of kings / Leader / (You) are
 of all / Protector / (You) are
 = You sustain the universe, the house of mercy; Leader of kings, Protector of all.
 #182
-birth-cycle / breaker / (You) are
+existence / breaker / (You) are
 foes / crusher / (You) are
 enemies / afflicter / (You) are
 recitation / inspirer / (You) are
-= You break the cycle of births and crush the foe; You afflict the enemy and inspire prayer.
+= You break the bonds of existence and crush the foe; You afflict the enemy and inspire prayer.
 #183
 stainless / made / (You) are
 all / creation / (You) are
@@ -331,9 +331,9 @@ salutation / of Indras / Indra / beginningless / Glory
 #188
 blemish-destroying / Form / of ornaments / Ornament
 salutation / of hopes / Hope / salutation / of the beautiful / Most Beautiful
-unbreakable / Form / limbless / nameless
-of three worlds destroyer / in three times / limbless / desireless
-= Your Form destroys all blemish, the Ornament of ornaments; salutation to the Hope of hopes, the most beautiful of all. Unbreakable Form, limbless and nameless; destroyer of the three worlds in all three times, without limbs, without desire.
+unbreakable / Form / bodiless / nameless
+of three worlds destroyer / in three times / bodiless / desireless
+= Your Form destroys all blemish, the Ornament of ornaments; salutation to the Hope of hopes, the most beautiful of all. Unbreakable Form, bodiless and nameless; destroyer of the three worlds in all three times, without body, without desire.
 #189
 Unconquerable
 Indestructible
@@ -344,8 +344,8 @@ Imperishable
 Unborn
 Eternal
 Imperishable
-All-pervading as space
-= Unborn and eternal; imperishable, pervading all like the sky.
+Ether
+= Unborn and eternal; imperishable, pervading all like the ether.
 #191
 Indestructible
 Unbreakable
@@ -391,9 +391,9 @@ evil deeds / Destroyer / of noble dharma / Glory
 #198
 ever / Truth-Consciousness-Bliss / enemies / Destroyer
 Gracious / Creator / in all / Dweller
-wondrous / Glory / wrathful / to foes
+wondrous / Glory / wrathful / to enemies
 Destroyer / Creator / Gracious / Merciful
-= Eternal Truth, Consciousness and Bliss, Destroyer of enemies; the Gracious Creator dwelling in all. Wondrous Glory, wrathful to the foe; Destroyer and Creator, Gracious and Merciful.
+= Eternal Truth, Consciousness and Bliss, Destroyer of enemies; the Gracious Creator dwelling in all. Wondrous Glory, wrathful to the enemy; Destroyer and Creator, Gracious and Merciful.
 #199
 four / directions / Pervader / four / directions / Enjoyer
 self-existent / glorious / at all times / with all / united
