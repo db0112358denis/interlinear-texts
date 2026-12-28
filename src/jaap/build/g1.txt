@@ -5,13 +5,13 @@ Immovable / Form / self-illumined / Light / of boundless splendour / is called
 millions / of Indras / Indra over / King / of kings / is reckoned
 of three worlds / Sovereign / gods / humans / demons / not this / not this / forest / grass-blades / say
 Your / all / names / tell / who / by deeds / names / recount / the wise
-= The One who has no features or marks, no colour, caste or lineage; whose form, hue, outline and garb no one can describe in any way. Called the Immovable Form, the self-illumined Light of boundless splendour; reckoned Lord of millions of Indras and King of kings. Sovereign of the three worlds — gods, humans, demons, even the grass of the forest say “not this, not this.” Who can tell all Your names? The wise name You by Your deeds.
+= The One who has no features or marks, no colour, caste or lineage; whose form, hue, outline and garb no one can describe in any way. Called the Immovable Image, the self-illumined Light of boundless splendour; reckoned Lord of millions of Indras and King of kings. Sovereign of the three worlds — gods, humans, demons, even the grass of the forest say “not this, not this.” Who can tell all Your names? The wise name You by Your deeds.
 #2
 salutation to You / Timeless One
 salutation to You / Merciful One
 salutation to You / Formless One
 salutation to You / Incomparable One
-= Salutation to You, Timeless and Merciful; salutation to You, Formless and beyond compare.
+= Salutation to You, Timeless and Merciful; salutation to You, Formless and Incomparable.
 #3
 salutation to You / Garbless One
 salutation to You / One beyond account
@@ -29,7 +29,7 @@ salutation to You / One beyond deeds
 salutation to You / One beyond creeds
 salutation to You / Nameless One
 salutation to You / Abodeless One
-= Salutation to You, beyond ritual deeds and creeds; salutation to You, without name or abode.
+= Salutation to You, beyond karma and creeds; salutation to You, without name or abode.
 #6
 salutation to You / Unconquerable One
 salutation to You / Fearless One
@@ -41,13 +41,13 @@ salutation to You / Colourless One
 salutation to You / Beginningless One
 salutation to You / Unpierceable One
 salutation to You / Unfathomable One
-= Salutation to You, colourless and without beginning; salutation to You, whom nothing can pierce, whose depth none can fathom.
+= Salutation to You, colourless and without beginning; salutation to You, unpierceable and unfathomable.
 #8
 salutation to You / Indestructible One
 salutation to You / Unbreakable One
 salutation to You / Bountiful One
 salutation to You / Limitless One
-= Salutation to You, indestructible and unbreakable; salutation to You, bountiful and without limit.
+= Salutation to You, indestructible and unbreakable; salutation to You, bountiful and boundless.
 #9
 salutation to You / the / One
 salutation to You / Not-One
@@ -59,7 +59,7 @@ salutation to You / Deedless One
 salutation to You / Doubtless One
 salutation to You / One without country
 salutation to You / One without garb
-= Salutation to You, free of ritual deeds and of doubt; salutation to You, who belong to no land and wear no garb.
+= Salutation to You, who are free of karma and of illusion; salutation to You, who belong to no land and wear no garb.
 #11
 salutation to You / Nameless One
 salutation to You / Desireless One
@@ -77,13 +77,13 @@ salutation to You / One beyond affliction
 salutation to You / Uninstalled One
 salutation to You / One honoured in three worlds
 salutation to You / Treasure
-= Salutation to You, free of affliction, established by none; salutation to You, honoured in the three worlds, the Treasure of all.
+= Salutation to You, who are free of affliction and established by none; salutation to You, honoured in the three worlds, the Treasure of all.
 #14
 salutation to You / Unfathomable One
 salutation to You / Immovable One
 salutation to You / Lord of the three aims
 salutation to You / Uncreated One
-= Salutation to You, unfathomable and immovable; salutation to You, Lord of the three aims of life, yourself uncreated.
+= Salutation to You, unfathomable and immovable; salutation to You, Lord of the three aims of life, Yourself uncreated.
 #15
 salutation to You / Enjoyer of all
 salutation to You / One in union with all
@@ -95,7 +95,7 @@ salutation to You / Inaccessible One
 salutation to You / All-pervading One
 salutation to You / Support of the waters
 salutation to You / Unsupported One
-= Salutation to You, beyond reach and yet pervading all; salutation to You, support of the waters, Yourself needing no support.
+= Salutation to You, inaccessible and all-pervading; salutation to You, support of the waters, Yourself needing no support.
 #17
 salutation to You / Casteless One
 salutation to You / One without lineage
@@ -113,7 +113,7 @@ salutation / of all / Death
 salutation / to all / Merciful
 salutation / in all / the Form
 salutation / of all / King
-= Salutation to the Death of all and to the One merciful to all; salutation to the One whose forms are all forms, King of all.
+= Salutation to the Death of all and to the One merciful to all; salutation to the One whose form is all forms, King of all.
 #20
 salutation / of all / Destroyer
 salutation / of all / Establisher
@@ -125,7 +125,7 @@ salutation to You / Divine One
 salutation to You / Mysterious One
 salutation to You / Unborn One
 salutation to You / Loveliest One
-= Salutation to You, Divine and mysterious; salutation to You, unborn and most lovely.
+= Salutation to You, Divine and mysterious; salutation to You, birthless, the Loveliest.
 #22
 salutation / to all / Pervading One
 salutation / in all realms / Present One
@@ -143,7 +143,7 @@ salutation to You / One beyond decay
 salutation to You / Creator
 salutation / in all / works
 salutation to You / Unbound One
-= Salutation to You, untouched by old age, the Creator; salutation to the One at work in all things, yet bound by none.
+= Salutation to You, untouched by decay, the Creator; salutation to the One at work in all things, yet bound by none.
 #25
 salutation to You / One without kin
 salutation to You / Fearless One
@@ -173,7 +173,7 @@ formless / (You) are
 incomparable / (You) are
 unborn / (You) are
 beyond being / (You) are
-= You are formless and beyond compare; You are unborn, beyond all becoming.
+= You are formless and incomparable; You are unborn, beyond all becoming.
 #30
 beyond account / (You) are
 garbless / (You) are
@@ -185,7 +185,7 @@ without support / (You) are
 indivisible / (You) are
 unconquerable / (You) are
 fearless / (You) are
-= You need no support and cannot be divided; You are unconquerable and fearless.
+= You need no support and are indivisible; You are unconquerable and fearless.
 #32
 honoured in three worlds / (You) are
 Treasure / (You) are
@@ -245,7 +245,7 @@ unseen / (You) are
 sorrowless / (You) are
 beyond deeds / (You) are
 beyond doubt / (You) are
-= You are unseen and without sorrow; beyond ritual deeds and beyond doubt.
+= You are unseen and without sorrow; beyond karma and free of illusion.
 #42
 unconquerable / (You) are
 fearless / (You) are
@@ -287,13 +287,13 @@ salutation / of dances / Dance
 salutation / of sounds / Sound
 salutation / of waters / Water
 salutation / of winds / Wind
-= Salutation to the Dance of dances and the Sound of sounds; salutation to the essence of water and of air.
+= Salutation to the Dance of dances and the Sound of sounds; salutation to the Water of waters and the Wind of winds.
 #49
 bodiless / nameless
 of all / the Form
 destroyer / slayer
 of all / Wealth
-= Bodiless and nameless, the Essence of all; Destroyer and Slayer, the glory of all things.
+= Bodiless and nameless, the Essence of all; Destroyer and Slayer, the Glory of all things.
 #50
 stain / without / stainless / Form
 salutation / of kings / King of kings / supreme / Form
@@ -311,11 +311,11 @@ salutation / of the world / Mother
 #53
 garbless / doubtless / non-indulgent / unconsumed
 salutation / of yoga / Lord of yogis / supremely / united
-= Without garb, without doubt, beyond indulgence and untouched by it; salutation to the Lord of yogis, uniting all.
+= Without garb, without illusion, beyond indulgence and untouched by it; salutation to the Lord of yogis, uniting all.
 #54
 salutation / ever / Narayan / fierce / in deeds
 salutation / of spirits / non-spirits / God / of noble dharma
-= Salutation to the eternal Narayan, fierce in action; salutation to the God of spirits and non-spirits, of noble righteousness.
+= Salutation to the eternal Narayan, fierce in action; salutation to the God of spirits and living beings, righteous in dharma.
 #55
 salutation / disease / Remover / salutation / love / embodied
 salutation / of kings / King / salutation / of rulers / Ruler
@@ -337,7 +337,7 @@ incomparable / formless / in all / Dweller
 #59
 ever / powers / giver / wisdom / giver / growth / bringer
 below / above / between / of sins / multitudes / Destroyer
-= Ever the Giver of spiritual powers and wisdom, the One who brings increase; pervading below, above and between, Destroyer of multitudes of sins.
+= Ever the Giver of spiritual powers and wisdom, the One who brings increase; pervading below, above and between, Remover of multitudes of sins.
 #60
 transcendent / supreme / Supreme Lord / unseen / Sustainer
 ever / at all times / powers / Giver / Merciful
