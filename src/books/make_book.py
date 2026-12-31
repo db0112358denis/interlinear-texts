@@ -21,7 +21,8 @@ def wspan(w, stop=False, pe=False):
     r = R(w)
     if stop and not re.search(r'[.!?]$', r):
         r += '.'
-    return f'<span class="w{" pe" if pe else ""}"><span class="g">{esc(G(w))}</span><span class="r">{re.sub(r"⟨(.+?)⟩", r"<u>\1</u>", esc(r))}</span></span>'
+    h = f'<span class="w{" pe" if pe else ""}"><span class="g">{esc(G(w))}</span><span class="r">{re.sub(r"⟨(.+?)⟩", r"<u>\1</u>", esc(r))}</span></span>'
+    return f'<span class="wb">{h}<span class="r">{esc(w[4])}</span></span>' if len(w) > 4 else h
 
 def group(ls):
     out, run, np = [], [], 0
@@ -76,23 +77,24 @@ C = {
    'Above every word is its word-for-word gloss. It follows the original word order and is a key to the text, not an English sentence. The sense of each stanza is given after it.',
    '<b>Namastang / Namastvang / Namo</b> are glossed “salutation (to You)”. In the Chaachree stanzas <b>haiñ</b> is “(You) are”; in the Bhagvati stanzas <b>Ke</b> is “that”.'],
    howG='word-for-word gloss', howR='text', online='Read online', onlineSub='with a switch to Russian'),
- ('chalisa','ru'): dict(title='Хануман Чалиса', by='Госвами Тулсидас', sym='ॐ', foot='АВАДХИ · XVI ВЕК',
+ ('chalisa','ru'): dict(title='Хануман Чалиса', by='Госвами Тульсидас', sym='ॐ', foot='АВАДХИ · XVI ВЕК',
    desc='Текст в кириллической транслитерации<br>с пословным переводом над каждым словом<br>и связным переводом каждого стиха',
    aboutH='О тексте', notes=[
-   'Хануман Чалиса — «Сорок стихов во славу Ханумана», гимн Госвами Тулсидаса (XVI век) на языке авадхи: две вступительные дохи, сорок чаупаи и заключительная доха.',
-   'Текст соответствует стандартному изданию Gita Press. Кириллица передаёт произношение упрощённо: долгота гласных и ретрофлексные согласные не обозначаются, носовой призвук передан буквой «н».',
+   'Хануман Чалиса — «Сорок стихов во славу Ханумана», гимн Госвами Тульсидаса (XVI век) на языке авадхи: две вступительные дохи, сорок чаупаи и заключительная доха.',
+   'Текст соответствует стандартному изданию Gita Press. Кириллица передаёт произношение упрощённо: долгота гласных и ретрофлексные согласные не обозначаются, носовой призвук в конце слова обычно не пишется.',
    'Над каждым словом — пословный перевод. Он точно следует порядку слов оригинала и служит ключом к тексту, а не связной фразой. Смысл стиха передан в переводе после него.',
+   '<b>Буква «х» после согласной</b> читается мягко: это не отдельный звук, а лёгкий выдох вместе с согласной. Сочетания <i>кх, гх, чх, тх, дх, пх, бх</i> произносятся слитно, как один звук.',
    'У многих имён в тексте несколько форм: Рама — также Рагхубар, Рагхупати, Рагхубир и Шрипати; Лакшман — Лакхан; Хануман — Паванкумар, Паванасут и Баджаранги.',
    '«Четыре плода» в первой дохе — четыре цели жизни: дхарма, артха, кама и мокша.'],
    howG='пословный перевод', howR='текст', online='Онлайн-версия', onlineSub='с переключением на английский язык'),
- ('chalisa','en'): dict(title='Hanumān Chālīsā', by='Goswāmī Tulsīdās', sym='ॐ', foot='AWADHI · 16TH CENTURY',
+ ('chalisa','en'): dict(title='Hanuman Chalisa', by='Goswami Tulsidas', sym='ॐ', foot='AWADHI · 16TH CENTURY',
    desc='Transliterated text<br>with a word-for-word gloss above every word<br>and a translation of every verse',
    aboutH='About this text', notes=[
-   'The Hanumān Chālīsā, “Forty Verses in praise of Hanumān”, is a hymn by Goswāmī Tulsīdās (16th century) in Awadhi: two opening dohās, forty chaupāīs and a closing dohā.',
-   'The text follows the standard Gita Press reading. The romanization marks long vowels (ā ī ū), retroflex consonants (<span class="bt">ṭ ḍ ṛ</span>) and nasalized vowels (ñ).',
+   'The Hanuman Chalisa, “Forty Verses in praise of Hanuman”, is a hymn by Goswami Tulsidas (16th century) in Awadhi: two opening dohas, forty chaupais and a closing doha.',
+   'The text follows the standard Gita Press reading. The transliteration uses a simple phonetic spelling: long vowels are written double (<i>aa, ee, oo</i>), and <i>ñ</i> marks a nasal vowel at the end of a word, as in <i>chaaroñ</i>.',
    'Above every word is its word-for-word gloss. It follows the original word order and is a key to the text, not an English sentence. The sense of each verse is given after it.',
-   'Many names appear in several forms: Rām is also Raghubar, Raghupati, Raghubīr and Shrīpati; Lakshman is Lakhan; Hanumān is Pavankumār, Pavanasut and Bajarangī.',
-   'The “four fruits” in the first dohā are the four aims of life: dharma, artha, kāma and moksha.'],
+   'Many names appear in several forms: Ram is also Raghubar, Raghupati, Raghubeer and Shreepati; Lakshman is Lakhan; Hanuman is Pavankumaar, Pavanasut and Bajarangee.',
+   'The “four fruits” in the first doha are the four aims of life: dharma, artha, kama and moksha.'],
    howG='word-for-word gloss', howR='text', online='Read online', onlineSub='with a switch to Russian'),
 }[(TEXT, LANG)]
 
@@ -138,11 +140,12 @@ body {{ margin: 0; color: #000; font: 10pt/1.35 "Lora", "Bitter", serif; }}
 .sec .t {{ display: block; font: 600 12pt/1.2 "Lora", "Bitter"; }}
 .sec .m {{ display: block; font: italic 8.5pt/1.3 "Lora"; margin-top: 1mm; }}
 .sec::after {{ content: ""; display: block; width: 18mm; margin: 2.2mm auto 0; border-top: 0.6pt solid #000; }}
-.st {{ display: grid; grid-template-columns: 7mm 1fr; column-gap: 1.5mm; break-inside: avoid; padding: 1.6mm 0 1.4mm; border-bottom: 0.4pt solid #999; }}
+.st {{ display: grid; grid-template-columns: 7mm 1fr; column-gap: 1.5mm; break-inside: avoid; padding: 1.6mm 0 1.8mm; }}
 .n {{ font: 600 8.5pt/1 "Lora"; padding-top: 3.2mm; text-align: right; }}
 .line {{ display: flex; flex-wrap: wrap; align-items: flex-end; gap: 0.6mm 2.2mm; margin: 0 0 0.6mm; }}
 .w {{ display: inline-flex; flex-direction: column; align-items: center; text-align: center; flex: none; }}
 .w.pe {{ margin-right: 2.2mm; }}
+.wb {{ display: inline-flex; align-items: flex-end; gap: 1.6mm; flex: none; }}
 .g {{ font: 7pt/1.15 "Fira Sans", sans-serif; max-width: 30mm; min-width: min-content; margin-bottom: 0.4mm; }}
 .r {{ font: {RWEIGHT} 10.6pt/1.2 {RFONT}; white-space: nowrap; }}
 .tr {{ font: italic 8.6pt/1.38 "Lora", "Bitter"; margin: 1.2mm 0 0.4mm; padding-left: 2.2mm; border-left: 0.6pt solid #000; }}

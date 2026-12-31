@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hanuman Chalisa Interlinear</title>
+<meta name="claude:search" content="Interlinear reading page of the Hanuman Chalisa of Tulsidas: two opening dohas, forty chaupais and a closing doha, with a word-by-word gloss above each transliterated word and a rendering after each verse. Switches between English and Russian, and can hide glosses or renderings. Also called Hanuman Chalisa word-for-word translation.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;1,400&family=Noto+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -13,7 +14,7 @@
    COLOUR and TYPE: white page, deep indigo ink, kesri accent for stanza numbers and chhand names; Noto Serif for the bani, Noto Sans for glosses.
    LAYOUT: one centred reading column; word stacks wrap like prose. */
 :root{color-scheme:light dark;
-  --bg:light-dark(#ffffff,#0f1324);--ink:light-dark(#141a3a,#e9ebf5);
+  --bg:light-dark(#ffffff,#000000);--ink:light-dark(#141a3a,#e9ebf5);
   --gloss:light-dark(#4d5685,#a9b1dc);--kesri:light-dark(#c25e00,#f0a24a);
   --rule:light-dark(#e3e5ee,#262c47);--soft:light-dark(#f5f6fa,#161b31)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -36,7 +37,9 @@ header p{margin:0;color:var(--gloss);max-width:62ch}
 .head .line{justify-content:center}.head .tr{border:0;padding:0}
 .chhand{margin:44px 0 6px;font:600 15px/1.3 "Noto Sans",sans-serif;color:var(--kesri);display:flex;align-items:center;gap:12px}
 .chhand::after{content:"";flex:1;height:1px;background:var(--rule)}
-.st{display:grid;grid-template-columns:44px minmax(0,1fr);gap:0 10px;padding:18px 0;border-bottom:1px solid var(--rule)}
+.st{display:grid;grid-template-columns:44px minmax(0,1fr);gap:0 10px;padding:18px 0}
+.num:empty{padding:0}
+.st:has(.num:empty)+.st{margin-top:14px}
 .num{font:600 15px/1 "Noto Serif",serif;color:var(--kesri);padding-top:30px;text-align:right}
 .line{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:flex-end;padding:6px 0}
 .w{display:inline-flex;flex-direction:column;align-items:center;text-align:center;flex:none}
@@ -44,8 +47,9 @@ header p{margin:0;color:var(--gloss);max-width:62ch}
 .r{font:19px/1.3 "Noto Serif",Georgia,serif;white-space:nowrap}
 .dand{font:19px/1.3 "Noto Serif",serif;color:var(--gloss);align-self:flex-end}
 .w.pe{margin-right:14px}
+.wb{display:inline-flex;align-items:flex-end;gap:10px;flex:none}
 .tr{font:italic 15.5px/1.5 "Noto Serif",serif;color:var(--gloss);margin:2px 0 10px;padding-left:12px;border-left:2px solid var(--rule)}
-.hide-tr .tr{display:none}
+.hide-tr .tr,.hide-tr .ht{display:none}
 .hide-g .g{display:none}
 .hide-g .line{row-gap:2px;column-gap:.32em}
 .hide-g .w.pe{margin-right:.7em}
@@ -87,6 +91,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 html{scroll-padding-top:70px}
 @media(max-width:600px){.nav{margin:0 -16px;padding:10px 16px}}
 @media(max-width:360px){.bar label{padding:0 7px;font-size:12.5px;gap:4px}.lang button{padding:0 9px;min-width:38px}}
+u{text-decoration:underline;text-decoration-skip-ink:none;text-underline-offset:.22em;text-decoration-thickness:.07em}
 .totop{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:9;width:44px;height:44px;border-radius:50%;border:1px solid var(--rule);background:var(--soft);color:var(--ink);display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15);opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s,transform .2s,visibility .2s;padding:0}
 .totop.show{opacity:.6;visibility:visible;transform:none}.totop.show:hover,.totop.show:focus-visible{opacity:1}.totop:hover{background:var(--kesri);color:#fff;border-color:var(--kesri)}
 @media print{.totop{display:none}}
@@ -97,7 +102,7 @@ html{scroll-padding-top:70px}
 
 <div class="wrap" id="top">
 <header>
-  <h1 data-i="title">Hanumān Chālīsā</h1>
+  <h1 data-i="title">Hanuman Chalisa</h1>
   <p data-i="intro"></p>
 </header>
 <div class="bar">
@@ -116,16 +121,16 @@ html{scroll-padding-top:70px}
 <script>
 {
 const PAIR=false;const KEY='chalisa-';const T={
- en:{title:'Hanumān Chālīsā',intro:'The Hanumān Chālīsā of Goswāmī Tulsīdās, written in Awadhi, in romanized form: two opening dohās, forty chaupāīs and a closing dohā. A word-for-word English gloss sits above each word, with a plain English rendering after each verse.',glosses:'Glosses',trans:'Translations',aboutH:'About this text',back:'Back to top',
-  notes:['The text follows the standard Gita Press reading. Romanization marks long vowels (ā ī ū), retroflex consonants (ṭ ḍ ṛ) and nasalized vowels (ñ, as in <i>chāroñ</i>, said like a soft nasal “n”), and drops the silent final “a” as the verses are recited.','Glosses follow word order exactly, so they read as a word-by-word key rather than English sentences. The rendering after each verse gives the sense.','Many names have several forms in the text: Rām is also Raghubar, Raghupati, Raghubīr and Shrīpati; Lakshman is Lakhan; Hanumān is Pavanakumār, Pavanasut and Bajarangī.','The “four fruits” in the first dohā are the four aims of life: dharma, artha, kāma and moksha.','Printable English booklet: <a href="https://db0112358denis.github.io/interlinear-texts/pdf/hanuman-chalisa-en-booklet-A4.pdf">A4 booklet (PDF)</a> · <a href="https://db0112358denis.github.io/interlinear-texts/pdf/hanuman-chalisa-en-A5.pdf">A5 pages (PDF)</a>. <a href="https://db0112358denis.github.io/interlinear-texts/">All texts</a>.']},
- ru:{title:'Хануман Чалиса',intro:'Хануман Чалиса Госвами Тулсидаса, написанная на языке авадхи, в кириллической транслитерации: две вступительные дохи, сорок чаупаи и заключительная доха. Над каждым словом — пословный русский перевод, после каждого стиха — связный перевод.',glosses:'Пословно',trans:'Перевод',aboutH:'О тексте',back:'Наверх',
-  notes:['Текст соответствует стандартному изданию Gita Press. Кириллица передаёт произношение упрощённо: долгота гласных и ретрофлексные согласные не обозначаются, носовой призвук передан буквой «н».','Пословный перевод точно следует порядку слов оригинала и служит ключом к тексту, а не связной фразой. Смысл стиха передан в переводе после него.','У многих имён в тексте несколько форм: Рама — также Рагхубар, Рагхупати, Рагхубир и Шрипати; Лакшман — Лакхан; Хануман — Паванакумар, Паванасут и Баджаранги.','«Четыре плода» в первой дохе — четыре цели жизни: дхарма, артха, кама и мокша.','Русский буклет для печати: <a href="https://db0112358denis.github.io/interlinear-texts/pdf/hanuman-chalisa-ru-booklet-A4.pdf">буклет A4 (PDF)</a> · <a href="https://db0112358denis.github.io/interlinear-texts/pdf/hanuman-chalisa-ru-A5.pdf">страницы A5 (PDF)</a>. <a href="https://db0112358denis.github.io/interlinear-texts/">Все тексты</a>.']}
+ en:{title:'Hanuman Chalisa',intro:'The Hanuman Chalisa of Goswami Tulsidas, written in Awadhi, in romanized form: two opening dohas, forty chaupais and a closing doha. A word-for-word English gloss sits above each word, with a plain English rendering after each verse.',glosses:'Glosses',trans:'Rendering',aboutH:'About this text',back:'Back to top',
+  notes:['The text follows the standard Gita Press reading. The Latin transliteration uses a simple phonetic spelling: long vowels are written double (<i>aa, ee, oo</i>), and <i>ñ</i> marks a nasal vowel at the end of a word, as in <i>chaaroñ</i>, said like a soft nasal “n”. It drops the silent final “a” as the verses are recited.','Glosses follow word order exactly, so they read as a word-by-word key rather than English sentences. The rendering after each verse gives the sense.','Many names have several forms in the text: Ram is also Raghubar, Raghupati, Raghubeer and Shreepati; Lakshman is Lakhan; Hanuman is Pavankumaar, Pavanasut and Bajarangee.','The “four fruits” in the first doha are the four aims of life: dharma, artha, kama and moksha.','Printable English booklet: <a href="https://db0112358denis.github.io/interlinear-texts/pdf/hanuman-chalisa-en-booklet-A4.pdf">A4 booklet (PDF)</a> · <a href="https://db0112358denis.github.io/interlinear-texts/pdf/hanuman-chalisa-en-A5.pdf">A5 pages (PDF)</a>. <a href="https://db0112358denis.github.io/interlinear-texts/">All texts</a>.']},
+ ru:{title:'Хануман Чалиса',intro:'Хануман Чалиса Госвами Тульсидаса, написанная на языке авадхи, в кириллической транслитерации: две вступительные дохи, сорок чаупаи и заключительная доха. Над каждым словом — пословный русский перевод, после каждого стиха — связный перевод.',glosses:'Пословно',trans:'Перевод',aboutH:'О тексте',back:'Наверх',
+  notes:['Текст соответствует стандартному изданию Gita Press. Кириллица передаёт произношение упрощённо: долгота гласных и ретрофлексные согласные не обозначаются, носовой призвук в конце слова обычно не пишется.','<b>Буква «х» после согласной</b> читается мягко: это не отдельный звук, а лёгкий выдох вместе с согласной. Сочетания <i>кх, гх, чх, тх, дх, пх, бх</i> произносятся слитно, как один звук: в слове <i>бхут</i> звучит «б» с выдохом, а не «б» и русское «х».','Пословный перевод точно следует порядку слов оригинала и служит ключом к тексту, а не связной фразой. Смысл стиха передан в переводе после него.','У многих имён в тексте несколько форм: Рама — также Рагхубар, Рагхупати, Рагхубир и Шрипати; Лакшман — Лакхан; Хануман — Паванакумар, Паванасут и Баджаранги.','«Четыре плода» в первой дохе — четыре цели жизни: дхарма, артха, кама и мокша.','Русский буклет для печати: <a href="https://db0112358denis.github.io/interlinear-texts/pdf/hanuman-chalisa-ru-booklet-A4.pdf">буклет A4 (PDF)</a> · <a href="https://db0112358denis.github.io/interlinear-texts/pdf/hanuman-chalisa-ru-A5.pdf">страницы A5 (PDF)</a>. <a href="https://db0112358denis.github.io/interlinear-texts/">Все тексты</a>.']}
 };
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let D=null,lang='en';
 try{const v=localStorage.getItem(KEY+'lang');if(v==='ru'||v==='en')lang=v}catch(e){}
 try{const q=new URLSearchParams(location.search).get('lang');if(q==='ru'||q==='en')lang=q}catch(e){}
-const wspan=(w,end,stop)=>{const r0=lang==='ru'?w[2]:w[0],r=r0+(stop&&!/[.!?]$/.test(r0)?'.':''),g=lang==='ru'?w[3]:w[1];return `<span class="w${end?' pe':''}"><span class="g">${esc(g)}</span><span class="r">${esc(r)}</span></span>`};
+const wspan=(w,end,stop)=>{const r0=lang==='ru'?w[2]:w[0],r=r0+(stop&&!/[.!?]$/.test(r0)?'.':''),g=lang==='ru'?w[3]:w[1];const h=`<span class="w${end?' pe':''}"><span class="g">${esc(g)}</span><span class="r">${esc(r).replace(/⟨(.+?)⟩/g,'<u>$1</u>')}</span></span>`;return w[4]?`<span class="wb">${h}<span class="dand">${esc(w[4])}</span></span>`:h};
 const group=ls=>{const out=[];let run=[],np=0;const flush=()=>{if(run.length){out.push(`<div class="line">${run.join('')}</div>`);run=[]}};
   for(const l of ls){if(PAIR&&l.length<=4){l.forEach((w,i)=>run.push(wspan(w,i===l.length-1)));if(++np===2){flush();np=0}}else{flush();np=0;out.push(`<div class="line">${l.map((w,i)=>wspan(w,false,i===l.length-1)).join('')}</div>`)}}
   flush();return out.join('')};
@@ -138,7 +143,7 @@ const render=()=>{
   const ru=lang==='ru';
   const head=`<div class="head">${D.head.map(l=>`<div class="line">${l.map(w=>wspan(w)).join('')}</div>`).join('')}<p class="tr">${esc(D.headTr[lang])}</p></div>`;
   document.getElementById('text').innerHTML=head+D.sections.map((s,i)=>{const ti=ru?s.titleRu:s.title,su=ru?s.subRu:s.sub;
-    return `<h2 class="chhand" id="sec${i}">${esc(ti)} <small>— ${esc(ru?s.glossRu:s.gloss)}${su?` · ${esc(su)}`:''}</small></h2>`+
+    return `<h2 class="chhand" id="sec${i}">${esc(ti)} <small class="ht"><span class="ht">— ${esc(ru?s.glossRu:s.gloss)}${su?' · ':''}</span>${su?esc(su).replace(/ \([^)]*\)/g,'<span class="ht">$&</span>'):''}</small></h2>`+
     s.stanzas.map(x=>`<div class="st" id="${x.id?'v'+x.id:'s'+x.n}"><div class="num">${esc(x.n)}</div><div>${group(x.l)}<p class="tr">${esc(ru?x.tr:x.t)}</p></div></div>`).join('')}).join('');
   document.getElementById('nav').innerHTML=D.sections.map((s,i)=>`<a href="#sec${i}">${esc(ru?s.titleRu:s.title)}<span>${esc(s.range||(ru?s.subRu:s.sub))}</span></a>`).join('');
 };
@@ -157,7 +162,7 @@ const bind=(id,cls)=>{const el=document.getElementById(id);const set=()=>root.cl
   set();el.addEventListener('change',()=>{keepPos(set);try{localStorage.setItem(KEY+id,el.checked?'1':'0')}catch(e){}})};
 bind('tg','hide-g');bind('tt','hide-tr');
 render();
-if('scrollRestoration' in history)history.scrollRestoration='manual';const PK='pos:'+location.pathname;let posReady=false;const savePos=()=>{if(!posReady)return;try{const sts=[...document.querySelectorAll('.st')];const el=sts.find(e=>e.getBoundingClientRect().bottom>60);sessionStorage.setItem(PK,JSON.stringify(el&&scrollY>0?{id:el.id,off:el.getBoundingClientRect().top}:{top:1}))}catch(e){}};let posT;addEventListener('scroll',()=>{clearTimeout(posT);posT=setTimeout(savePos,150)},{passive:true});addEventListener('pagehide',savePos);const restorePos=()=>{let p=null;try{p=JSON.parse(sessionStorage.getItem(PK))}catch(e){}const go=()=>{if(p&&p.id){const el=document.getElementById(p.id);if(el)scrollBy(0,el.getBoundingClientRect().top-p.off)}else if(p&&p.top){scrollTo(0,0)}else if(location.hash){const el=document.getElementById(location.hash.slice(1));if(el)el.scrollIntoView()}};go();requestAnimationFrame(go);if(document.fonts)document.fonts.ready.then(()=>{go();posReady=true});else posReady=true;setTimeout(()=>{posReady=true},1500)};fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{D=d;render();restorePos()})
+if('scrollRestoration' in history)history.scrollRestoration='manual';const PK=KEY+'pos';let hotPos=null;const readPos=()=>{const sts=[...document.querySelectorAll('.st')];const el=sts.find(e=>e.getBoundingClientRect().bottom>60);return el&&scrollY>0?{id:el.id,off:el.getBoundingClientRect().top}:{top:1}};let posReady=false;const savePos=()=>{if(!posReady)return;try{sessionStorage.setItem(PK,JSON.stringify(readPos()))}catch(e){}};let posT;addEventListener('scroll',()=>{clearTimeout(posT);posT=setTimeout(savePos,150)},{passive:true});addEventListener('pagehide',savePos);const restorePos=()=>{let p=hotPos;if(!p)try{p=JSON.parse(sessionStorage.getItem(PK))}catch(e){}const go=()=>{if(p&&p.id){const el=document.getElementById(p.id);if(el)scrollBy(0,el.getBoundingClientRect().top-p.off)}else if(p&&p.top){scrollTo(0,0)}else if(location.hash){const el=document.getElementById(location.hash.slice(1));if(el)el.scrollIntoView()}};go();requestAnimationFrame(go);if(document.fonts)document.fonts.ready.then(()=>{go();posReady=true});else posReady=true;setTimeout(()=>{posReady=true},1500)};/* a new version reloads the page: hand the reading position over to it */try{const H=window.claude&&window.claude.hot;if(H){if(H.snapshot)H.snapshot(()=>D&&posReady?readPos():hotPos||{});if(H.ready)H.ready(d=>{if(d&&(d.id||d.top)){hotPos=d;if(D)restorePos()}});else if(H.data&&(H.data.id||H.data.top))hotPos=H.data}}catch(e){}fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{D=d;render();restorePos()})
  .catch(()=>{root.innerHTML='<p>Could not load the text. Please reload the page.</p>'});
 }
 

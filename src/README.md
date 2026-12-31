@@ -22,7 +22,9 @@ cd /home/claude/jaap/build && npm install escape-string-regexp   # only dependen
 
 ## Hanuman Chalisa (`chalisa/`)
 
-`src.txt` + `build.js` → `data.json`.
+`data.json` is the source and is edited directly. Each word is `[latin, english gloss, cyrillic, russian gloss]`, with an optional fifth item `"|"` for the pause inside a doha line; `t` and `tr` are the English and Russian renderings; `n` is empty for the dohas. The old generator (`src.txt`, `build.js`) is in `archive/hanuman-chalisa-old-build/` and no longer matches the text.
+
+Page: `chalisa/index.html` (the copy in `hanuman-chalisa/index.html` has favicons; keep both in step).
 
 ## Booklets (`books/`)
 
@@ -30,4 +32,4 @@ cd /home/claude/jaap/build && npm install escape-string-regexp   # only dependen
 
 ## Publishing
 
-Copy `data.json` into `jaap-sahib/` and the PDFs into `pdf/`, then commit and push. GitHub Pages serves the site.
+Copy each `data.json` into `jaap-sahib/` or `hanuman-chalisa/` and the PDFs into `pdf/`, then commit and push. GitHub Pages serves the site.

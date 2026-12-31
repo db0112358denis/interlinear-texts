@@ -39,7 +39,7 @@ header p{margin:0;color:var(--gloss);max-width:62ch}
 .head .line{justify-content:center}.head .tr{border:0;padding:0}
 .chhand{margin:44px 0 6px;font:600 15px/1.3 "Noto Sans",sans-serif;color:var(--kesri);display:flex;align-items:center;gap:12px}
 .chhand::after{content:"";flex:1;height:1px;background:var(--rule)}
-.st{display:grid;grid-template-columns:44px minmax(0,1fr);gap:0 10px;padding:18px 0;border-bottom:1px solid var(--rule)}
+.st{display:grid;grid-template-columns:44px minmax(0,1fr);gap:0 10px;padding:18px 0}
 .num{font:600 15px/1 "Noto Serif",serif;color:var(--kesri);padding-top:30px;text-align:right}
 .line{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:flex-end;padding:6px 0}
 .w{display:inline-flex;flex-direction:column;align-items:center;text-align:center;flex:none}
@@ -48,7 +48,7 @@ header p{margin:0;color:var(--gloss);max-width:62ch}
 .dand{font:19px/1.3 "Noto Serif",serif;color:var(--gloss);align-self:flex-end}
 .w.pe{margin-right:14px}
 .tr{font:italic 15.5px/1.5 "Noto Serif",serif;color:var(--gloss);margin:2px 0 10px;padding-left:12px;border-left:2px solid var(--rule)}
-.hide-tr .tr{display:none}
+.hide-tr .tr,.hide-tr .ht{display:none}
 .hide-g .g{display:none}
 .hide-g .line{row-gap:2px;column-gap:.32em}
 .hide-g .w.pe{margin-right:.7em}
@@ -142,7 +142,7 @@ const render=()=>{
   const ru=lang==='ru';
   const head=`<div class="head">${D.head.map(l=>`<div class="line">${l.map(w=>wspan(w)).join('')}</div>`).join('')}<p class="tr">${esc(D.headTr[lang])}</p></div>`;
   document.getElementById('text').innerHTML=head+D.sections.map((s,i)=>{const ti=ru?s.titleRu:s.title,su=ru?s.subRu:s.sub;
-    return `<h2 class="chhand" id="sec${i}">${esc(ti)} <small>— ${esc(ru?s.glossRu:s.gloss)}${su?` · ${esc(su)}`:''}</small></h2>`+
+    return `<h2 class="chhand" id="sec${i}">${esc(ti)} <small${su?'':' class="ht"'}><span class="ht">— ${esc(ru?s.glossRu:s.gloss)}${su?' · ':''}</span>${su?esc(su).replace(/ \([^)]*\)/g,'<span class="ht">$&</span>'):''}</small></h2>`+
     s.stanzas.map(x=>`<div class="st" id="s${x.n}"><div class="num">${x.n}</div><div>${group(x.l)}<p class="tr">${esc(ru?x.tr:x.t)}</p></div></div>`).join('')}).join('');
   document.getElementById('nav').innerHTML=D.sections.map((s,i)=>`<a href="#sec${i}">${esc((ru?s.titleRu:s.title).replace(/ (Chhand|Чханд)$/,''))}<span>${s.from===s.to?s.from:s.from+'–'+s.to}</span></a>`).join('');
 };
@@ -161,7 +161,7 @@ const bind=(id,cls)=>{const el=document.getElementById(id);const set=()=>root.cl
   set();el.addEventListener('change',()=>{keepPos(set);try{localStorage.setItem('jaap-'+id,el.checked?'1':'0')}catch(e){}})};
 bind('tg','hide-g');bind('tt','hide-tr');
 render();
-if('scrollRestoration' in history)history.scrollRestoration='manual';const PK='pos:'+location.pathname;let posReady=false;const savePos=()=>{if(!posReady)return;try{const sts=[...document.querySelectorAll('.st')];const el=sts.find(e=>e.getBoundingClientRect().bottom>60);sessionStorage.setItem(PK,JSON.stringify(el&&scrollY>0?{id:el.id,off:el.getBoundingClientRect().top}:{top:1}))}catch(e){}};let posT;addEventListener('scroll',()=>{clearTimeout(posT);posT=setTimeout(savePos,150)},{passive:true});addEventListener('pagehide',savePos);const restorePos=()=>{let p=null;try{p=JSON.parse(sessionStorage.getItem(PK))}catch(e){}const go=()=>{if(p&&p.id){const el=document.getElementById(p.id);if(el)scrollBy(0,el.getBoundingClientRect().top-p.off)}else if(p&&p.top){scrollTo(0,0)}else if(location.hash){const el=document.getElementById(location.hash.slice(1));if(el)el.scrollIntoView()}};go();requestAnimationFrame(go);if(document.fonts)document.fonts.ready.then(()=>{go();posReady=true});else posReady=true;setTimeout(()=>{posReady=true},1500)};fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{D=d;render();restorePos()})
+if('scrollRestoration' in history)history.scrollRestoration='manual';const PK='jaap-pos';let hotPos=null;const readPos=()=>{const sts=[...document.querySelectorAll('.st')];const el=sts.find(e=>e.getBoundingClientRect().bottom>60);return el&&scrollY>0?{id:el.id,off:el.getBoundingClientRect().top}:{top:1}};let posReady=false;const savePos=()=>{if(!posReady)return;try{sessionStorage.setItem(PK,JSON.stringify(readPos()))}catch(e){}};let posT;addEventListener('scroll',()=>{clearTimeout(posT);posT=setTimeout(savePos,150)},{passive:true});addEventListener('pagehide',savePos);const restorePos=()=>{let p=hotPos;if(!p)try{p=JSON.parse(sessionStorage.getItem(PK))}catch(e){}const go=()=>{if(p&&p.id){const el=document.getElementById(p.id);if(el)scrollBy(0,el.getBoundingClientRect().top-p.off)}else if(p&&p.top){scrollTo(0,0)}else if(location.hash){const el=document.getElementById(location.hash.slice(1));if(el)el.scrollIntoView()}};go();requestAnimationFrame(go);if(document.fonts)document.fonts.ready.then(()=>{go();posReady=true});else posReady=true;setTimeout(()=>{posReady=true},1500)};/* a new version reloads the page: hand the reading position over to it */try{const H=window.claude&&window.claude.hot;if(H){if(H.snapshot)H.snapshot(()=>D&&posReady?readPos():hotPos||{});if(H.ready)H.ready(d=>{if(d&&(d.id||d.top)){hotPos=d;if(D)restorePos()}});else if(H.data&&(H.data.id||H.data.top))hotPos=H.data}}catch(e){}fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{D=d;render();restorePos()})
  .catch(()=>{root.innerHTML='<p>Could not load the text. Please reload the page.</p>'});
 }
 
