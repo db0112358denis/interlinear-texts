@@ -12,7 +12,7 @@ Two prayers presented interlinearly: a word-for-word gloss above every word of t
 ## Notes
 
 - The Latin transliteration uses a simple phonetic spelling: long vowels are written double (aa, ee, oo), and ñ marks a nasal vowel.
-- The Russian (Cyrillic) transliteration follows how the Jaap Sahib is sung, and was corrected by ear against recitation.
+- The Russian (Cyrillic) transliteration of Jaap Sahib is based on the Gobind Sadan edition (gobindsadan-rus.org).
 - Glosses follow the original word order exactly; they are a key to the text, not English or Russian sentences.
 - Where commentators differ, one common reading is used. Corrections are welcome via GitHub issues.
 
